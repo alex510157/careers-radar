@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '17 22 * * 4'   # Friday 06:17 Taiwan time (after the Claude version's Thursday run)
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['scraper/**', '.github/workflows/**', 'tools/**']
 
 permissions:
   contents: write
