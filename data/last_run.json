@@ -3,37 +3,39 @@
  "ok": {
   "amd": 27,
   "ms": 18,
+  "mi": 9,
   "qc": 46,
   "az": 41,
   "ts": 12,
-  "ar": 3,
+  "ar": 2,
   "dl": 82
  },
  "failed": {
-  "nv": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "nv": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
   "in": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-  "hp": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "hp": "HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
   "he": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "bc": "HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
-  "mi": "RuntimeError: 0 jobs returned (site changed or blocked)"
+  "bc": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "new": {
   "amd": 0,
   "ms": 0,
+  "mi": 9,
   "qc": 0,
   "az": 0,
   "ts": 0,
   "ar": 0,
-  "dl": 2
+  "dl": 0
  },
  "closed": {
   "amd": 0,
   "ms": 0,
+  "mi": 9,
   "qc": 0,
   "az": 0,
   "ts": 0,
-  "ar": 0,
-  "dl": 26
+  "ar": 1,
+  "dl": 0
  },
  "debug": {
   "apply.careers.microsoft.com": {
@@ -69,22 +71,22 @@
     "data",
     "metadata"
    ],
-   "count": 542,
+   "count": 118,
    "locs": [
     [
-     "Taichung City, Taichung City, Taiwan"
+     "Taipei City, Taipei City, Taiwan"
     ],
     [
-     "Taichung City, Taichung City, Taiwan"
+     "Taipei City, Taipei City, Taiwan"
     ],
     [
-     "Taichung City, Taichung City, Taiwan"
+     "Taipei City, Taipei City, Taiwan"
     ],
     [
-     "Taichung City, Taichung City, Taiwan"
+     "Taipei City, Taipei City, Taiwan"
     ],
     [
-     "Taichung City, Taichung City, Taiwan"
+     "Taipei City, Taipei City, Taiwan"
     ]
    ]
   },
@@ -125,299 +127,12 @@
    15,
    18,
    18,
+   15,
    18,
    18
   ],
-  "arm_skip": [
-   [
-    "Senior CPU Performance Engineer",
-    "Cambridge; Sophia Antipolis"
-   ],
-   [
-    "Graduate GPU Hardware Verification Engineer",
-    "Lund"
-   ],
-   [
-    "Staff AI Solutions specialist",
-    "Cambridge"
-   ],
-   [
-    "Compiler Engineer (Machine Learning)",
-    "Lund; Cambridge"
-   ],
-   [
-    "Principal High-Speed I/O Architect (PCIe, CXL, UA Link)",
-    "San Jose"
-   ],
-   [
-    "SoC Performance Analysis Engineer",
-    "Sophia Antipolis"
-   ],
-   [
-    "Senior Account Manager",
-    "San Jose"
-   ],
-   [
-    "Principal Hardware Performance Specialist",
-    "Cambridge"
-   ],
-   [
-    "Senior Principal System Architect",
-    "San Jose; Austin"
-   ],
-   [
-    "Senior AI Platform Engineer",
-    "Austin"
-   ],
-   [
-    "Staff Full Stack Software Engineer",
-    "Cambridge"
-   ],
-   [
-    "Principal IT Solution Architect",
-    "Bangalore"
-   ],
-   [
-    "Software/System Test Engineer",
-    "Budapest"
-   ],
-   [
-    "Senior Principal Real Time Interconnect Architect",
-    "Cambridge; Sheffield"
-   ],
-   [
-    "Staff Software Engineer, Performance Tooling",
-    "Austin"
-   ],
-   [
-    "Embedded Software Engineer / Senior Embedded Software Engineer",
-    "Bangalore"
-   ],
-   [
-    "Senior Principal System Technologist",
-    "Toronto"
-   ],
-   [
-    "Staff DFT Solutions Engineer – Chip Methodology & Automation (CMA)",
-    "Bangalore"
-   ],
-   [
-    "Senior Director, Technical Program Management (Post Silicon)",
-    "Austin; San Diego"
-   ],
-   [
-    "Staff Architecture Formal Engineer",
-    "Cambridge"
-   ],
-   [
-    "Senior Director, SoC Power and Clocking Technology",
-    "San Jose"
-   ],
-   [
-    "Staff SoC RTL Performance Analysis Engineer",
-    "Austin"
-   ],
-   [
-    "Staff Design Verification Engineer - Coherent Interconnect",
-    "Austin"
-   ],
-   [
-    "SoC Security Architect",
-    "Toronto"
-   ],
-   [
-    "Staff TPM",
-    "Cambridge"
-   ],
-   [
-    "Principal SOC Modeling Engineer",
-    "Bangalore"
-   ],
-   [
-    "Staff Verification Engineer - Media IP",
-    "Cambridge; Manchester"
-   ],
-   [
-    "Staff Security Architect",
-    "Toronto"
-   ],
-   [
-    "Principal Security Engineer - Fuzzing Specialist",
-    "Cambridge"
-   ],
-   [
-    "Offensive Security Engineer – CPU Microarchitecture Specialist",
-    "Cambridge"
-   ],
-   [
-    "Director of Software Architecture",
-    "Cambridge"
-   ],
-   [
-    "Principal Test Engineer – Manufacturing Test Operations",
-    "Bangalore"
-   ],
-   [
-    "Principal Product Security Architect",
-    "Sophia Antipolis"
-   ],
-   [
-    "Senior Software ML Engineer",
-    "Galway"
-   ],
-   [
-    "Senior Engineering Manger - GNU Toolchain",
-    "Cambridge"
-   ],
-   [
-    "Staff Software Engineer – SoC SW Productisation",
-    "Sophia Antipolis"
-   ],
-   [
-    "Principal Software Project Manager",
-    "Cambridge"
-   ],
-   [
-    "Senior CPU Verification Engineer",
-    "Bangalore"
-   ],
-   [
-    "Director of Sales  (Cloud AI & Datacenter Silicon)",
-    "San Jose"
-   ],
-   [
-    "Firmware Security / PenTest Engineer",
-    "Budapest"
-   ],
-   [
-    "Power Management Software Engineer",
-    "Cambridge"
-   ],
-   [
-    "Senior FPGA & Emulation Performance Engineer",
-    "Austin"
-   ],
-   [
-    "Staff Software Engineer",
-    "Bangalore"
-   ],
-   [
-    "Senior AI & Compute Systems Engineer, Workforce Development",
-    "Cambridge"
-   ],
-   [
-    "Senior Manager of Software Technology and Products",
-    "Cambridge"
-   ],
-   [
-    "Principal Field Applications Engineering Silicon",
-    "San Jose; Austin"
-   ],
-   [
-    "Staff Engineer",
-    "Bangalore"
-   ],
-   [
-    "Staff Hardware AI Engineer",
-    "Cambridge; Trondheim; Sophia Antipolis"
-   ],
-   [
-    "Senior RTL Design Engineer",
-    "Bristol"
-   ],
-   [
-    "Architecture Verification Engineer",
-    "Bangalore"
-   ],
-   [
-    "Senior Director, SoC Power and Clocking Technology",
-    "Austin; San Diego"
-   ],
-   [
-    "Principal/Senior Principal Engineer – Arm Architecture Reference Manual (ARM)",
-    "Cambridge"
-   ],
-   [
-    "Staff Software Engineer – DSP & AI Optimisation",
-    "Cambridge"
-   ],
-   [
-    "Senior Director, SoC Power and Clocking Technology",
-    "Toronto"
-   ],
-   [
-    "Principal FAE",
-    "San Jose"
-   ],
-   [
-    "Staff Software Engineer",
-    "Cambridge"
-   ],
-   [
-    "Principal Software Engineer – Infrastructure SoC Software",
-    "Munich"
-   ],
-   [
-    "EDA Optimisation Engineer",
-    "Cambridge"
-   ],
-   [
-    "Workplace Technical Specialist",
-    "Sophia Antipolis"
-   ],
-   [
-    "PCB Engineering Manager",
-    "Cambridge"
-   ],
-   [
-    "Senior AI Specialist",
-    "Austin"
-   ],
-   [
-    "Principal UX Researcher, AI & Developer Platforms",
-    "San Jose; Austin; Seattle"
-   ],
-   [
-    "SoC Architect",
-    "Austin; Chandler"
-   ],
-   [
-    "Staff Functional Test Verification/Simulation Engineer",
-    "Bangalore"
-   ],
-   [
-    "Staff ATE Test Engineer",
-    "Bangalore"
-   ],
-   [
-    "Staff Engineer",
-    "Bangalore"
-   ],
-   [
-    "Staff Firmware Engineer - Memory Subsystem Lead",
-    "Bangalore"
-   ],
-   [
-    "Staff Private Cloud Engineer",
-    "Bangalore"
-   ],
-   [
-    "Tools & Licensing Applications Engineer",
-    "Bangalore"
-   ],
-   [
-    "Principal SoC FW Validation/Productization Engineer",
-    "Budapest"
-   ],
-   [
-    "SoC Functional Safety and Cybersecurity Manager",
-    "Austin"
-   ],
-   [
-    "Senior Verification Engineer",
-    "Cambridge; Sheffield; Bristol"
-   ]
-  ],
+  "arm_skip": 43,
   "dell_found": 82
- }
+ },
+ "dell_dropped_not_public": 28
 }
