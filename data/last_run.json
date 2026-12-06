@@ -1,9 +1,38 @@
 {
  "date": "2026-12-06",
- "ok": {},
- "failed": {
-  "az": "ProxyError: HTTPSConnectionPool(host='www.amazon.jobs', port=443): Max retries exceeded with url: /en/search.json?normalized_country_code%5B%5D=TWN&result_limit=100&offset=0 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
+ "ok": {
+  "amd": 27,
+  "ms": 18,
+  "qc": 46,
+  "az": 41,
+  "ts": 12,
+  "ar": 3,
+  "dl": 80
  },
- "new": {},
- "closed": {}
+ "failed": {
+  "nv": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+  "in": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
+  "hp": "HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+  "he": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
+  "bc": "HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
+  "mi": "RuntimeError: 0 jobs returned (site changed or blocked)"
+ },
+ "new": {
+  "amd": 2,
+  "ms": 0,
+  "qc": 0,
+  "az": 0,
+  "ts": 0,
+  "ar": 0,
+  "dl": 4
+ },
+ "closed": {
+  "amd": 1,
+  "ms": 6,
+  "qc": 0,
+  "az": 1,
+  "ts": 0,
+  "ar": 5,
+  "dl": 28
+ }
 }
