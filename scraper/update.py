@@ -19,6 +19,7 @@ UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       'Accept-Language': 'en-US,en;q=0.9'}
 TODAY = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=8)).strftime('%Y-%m-%d')
 S = requests.Session(); S.headers.update(UA)
+DEBUG = {}
 KEEP_LOC = re.compile(r'taipei|new taipei|remote.{0,20}(taiwan|twn)|taiwan.{0,10}remote|台北|新北', re.I)
 INTERN = re.compile(r'\b(intern|internship|co-?op)\b', re.I)
 
@@ -84,15 +85,24 @@ def keep(title, loc):
 # ---------- fetchers: each returns list of dicts {id,t,l,d,dept,desc,url,sal,pid} ----------
 def workday(host, tenant, site, strip_jr=False):
     base = f'https://{host}/wday/cxs/{tenant}/{site}'
+    hdr = {'Accept': 'application/json', 'Content-Type': 'application/json', 'Origin': f'https://{host}', 'Referer': f'https://{host}/en-US/{site}'}
+    try:
+        S.get(f'https://{host}/en-US/{site}', timeout=30)
+    except requests.RequestException:
+        pass
     seen, out, off = set(), [], 0
     while True:
-        r = S.post(base + '/jobs', json={'appliedFacets': {}, 'limit': 20, 'offset': off, 'searchText': 'Taipei'}, timeout=30)
+        for attempt in range(4):
+            r = S.post(base + '/jobs', json={'appliedFacets': {}, 'limit': 20, 'offset': off, 'searchText': 'Taipei'}, headers=hdr, timeout=30)
+            if r.status_code != 429:
+                break
+            time.sleep(15 * (attempt + 1))
         r.raise_for_status(); j = r.json(); posts = j.get('jobPostings') or []
         for p in posts:
             if p.get('externalPath') in seen:
                 continue
             seen.add(p.get('externalPath'))
-            d = S.get(base + p['externalPath'], timeout=30).json().get('jobPostingInfo', {})
+            d = S.get(base + p['externalPath'], headers=hdr, timeout=30).json().get('jobPostingInfo', {})
             locs = '; '.join([d.get('location') or p.get('locationsText') or ''] + (d.get('additionalLocations') or []))
             if not keep(d.get('title') or p.get('title'), locs):
                 continue
@@ -115,6 +125,8 @@ def eightfold(host, domain, location='Taiwan'):
     while True:
         j = S.get(f'https://{host}/api/pcsx/search', params={'domain': domain, 'query': '', 'location': location, 'start': start, 'num': 10}, timeout=30).json()
         pos = (j.get('data') or {}).get('positions') or []
+        if start == 0:
+            DEBUG[host] = {'keys': list(j.keys())[:10], 'count': (j.get('data') or {}).get('count'), 'locs': [p.get('locations') for p in pos[:5]]}
         for p in pos:
             locs = '; '.join(p.get('locations') or p.get('standardizedLocations') or [])
             if not keep(p.get('name'), locs):
@@ -175,12 +187,23 @@ def amd():
 
 def dell():
     base = 'https://enterpriseplatform.dell.com/hcmRestApi/resources/latest'
-    out, off = [], 0
-    while True:
-        j = S.get(f'{base}/recruitingCEJobRequisitions', params={'onlyData': 'true', 'expand': 'requisitionList.secondaryLocations',
-                  'finder': f'findReqs;siteNumber=CX_1,keyword=Taiwan,limit=100,offset={off},sortBy=POSTING_DATES_DESC'}, timeout=30).json()
-        it = (j.get('items') or [{}])[0]; reqs = it.get('requisitionList') or []
-        for x in reqs:
+    out, seen = [], set()
+    allreqs = []
+    for kw in ('Taiwan', 'Taipei'):
+        off = 0
+        while True:
+            j = S.get(f'{base}/recruitingCEJobRequisitions', params={'onlyData': 'true', 'expand': 'requisitionList.secondaryLocations',
+                      'finder': f'findReqs;siteNumber=CX_1,keyword={kw},limit=100,offset={off},sortBy=POSTING_DATES_DESC'}, timeout=30).json()
+            it = (j.get('items') or [{}])[0]; reqs = it.get('requisitionList') or []
+            for x in reqs:
+                if x['Id'] not in seen:
+                    seen.add(x['Id']); allreqs.append(x)
+            off += 100
+            if not reqs or off >= (it.get('TotalJobsCount') or 0):
+                break
+    DEBUG['dell_found'] = len(allreqs)
+    if True:
+        for x in allreqs:
             loc = x.get('PrimaryLocation') or ''
             if x.get('PrimaryLocationCountry') not in ('TW', None) and 'taiwan' not in loc.lower():
                 continue
@@ -198,9 +221,6 @@ def dell():
             out.append({'id': str(x['Id']), 't': x.get('Title'), 'l': 'New Taipei' if 'new taipei' in loc.lower() else 'Taipei', 'd': iso(x.get('PostedDate')),
                         'dept': x.get('JobFunction') or '', 'desc': txt, 'sg': 'ISG' if isg and not csg else 'CSG' if csg and not isg else ''})
             time.sleep(0.3)
-        off += 100
-        if not reqs or off >= (it.get('TotalJobsCount') or 0):
-            break
     return out
 
 
@@ -233,6 +253,7 @@ def arm():
     for page in range(1, 6):
         h = S.get('https://careers.arm.com/search-jobs/Taiwan', params={'p': page}, timeout=30).text
         links = set(re.findall(r'href="(/job/[^"]+)"', h))
+        DEBUG.setdefault('arm', []).append(len(links))
         if not links - seen:
             break
         for path in links - seen:
@@ -249,6 +270,7 @@ def arm():
                 locs = locs if isinstance(locs, list) else [locs]
                 ltxt = '; '.join(((l.get('address') or {}).get('addressLocality') or '') for l in locs if isinstance(l, dict))
                 if not keep(jp.get('title'), ltxt):
+                    DEBUG.setdefault('arm_skip', []).append([jp.get('title'), ltxt][:2])
                     continue
                 txt = html2text(jp.get('description'))
                 txt = re.split(r'§(Our 10x Mindset|Use of AI|Accommodations|Hybrid Working|Equal Opportunities)', txt)[0]
@@ -300,7 +322,7 @@ def main():
     DL = json.load(open('site/dell.json', encoding='utf8'))
     for key in ('closed', 'snap', 'upd', 'rep', 'chg', 'fs'):
         H.setdefault(key, {})
-    report = {'date': TODAY, 'ok': {}, 'failed': {}, 'new': {}, 'closed': {}}
+    report = {'date': TODAY, 'ok': {}, 'failed': {}, 'new': {}, 'closed': {}, 'debug': DEBUG}
     only = set(sys.argv[1:])
     for k, f in FETCH.items():
         if only and k not in only:
