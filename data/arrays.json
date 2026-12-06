@@ -1212,14 +1212,6 @@
 "2026-11-18"
 ],
 [
-"1970393556939520",
-"200044250",
-"Senior Service Manager - Technical Customer Relationship",
-"Taiwan, Taipei City, Taipei",
-"Support Escalation Management",
-"2026-11-13"
-],
-[
 "1970393557104426",
 "200068963",
 "Cloud Solution Architect - Cloud & AI App",
@@ -1234,6 +1226,14 @@
 "Taiwan, Taipei City, Taipei",
 "Technical Support Engineering",
 "2026-09-21"
+],
+[
+"1970393556939520",
+"200044250",
+"Senior Service Manager - Technical Customer Relationship",
+"Taiwan, Taipei City, Taipei",
+"Support Escalation Management",
+"2026-11-13"
 ]
 ],
 "AP": [
@@ -1649,15 +1649,6 @@
 ],
 "MI": [
 [
-"44987151",
-"Staff Market Analyst",
-"Taipei City, Taipei City, Taiwan",
-"2026-10-23",
-"CMBU",
-"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
-"https://careers.micron.com/careers/job/44987151"
-],
-[
 "45635351",
 "Principal, Post-Merger Integration",
 "Taipei City, Taipei City, Taiwan",
@@ -1665,24 +1656,6 @@
 "CSCD",
 "Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
 "https://careers.micron.com/careers/job/45635351"
-],
-[
-"44515601",
-"SR. Sales Development Representative",
-"Taipei City, Taipei City, Taiwan",
-"2026-09-17",
-"Sales Organization",
-"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
-"https://careers.micron.com/careers/job/44515601"
-],
-[
-"42254591",
-"Field Applications Engineer",
-"Taipei City, Taipei City, Taiwan",
-"2026-06-15",
-"Sales Organization",
-"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
-"https://careers.micron.com/careers/job/42254591"
 ],
 [
 "43515409",
@@ -1694,13 +1667,13 @@
 "https://careers.micron.com/careers/job/43515409"
 ],
 [
-"42799771",
-"APAC Technology Strategy & Ecosystem",
+"42254591",
+"Field Applications Engineer",
 "Taipei City, Taipei City, Taiwan",
-"2026-10-19",
+"2026-06-15",
 "Sales Organization",
 "Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
-"https://careers.micron.com/careers/job/42799771"
+"https://careers.micron.com/careers/job/42254591"
 ],
 [
 "44138954",
@@ -1721,6 +1694,24 @@
 "https://careers.micron.com/careers/job/44143838"
 ],
 [
+"42799771",
+"APAC Technology Strategy & Ecosystem",
+"Taipei City, Taipei City, Taiwan",
+"2026-10-19",
+"Sales Organization",
+"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
+"https://careers.micron.com/careers/job/42799771"
+],
+[
+"44515601",
+"SR. Sales Development Representative",
+"Taipei City, Taipei City, Taiwan",
+"2026-09-17",
+"Sales Organization",
+"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
+"https://careers.micron.com/careers/job/44515601"
+],
+[
 "44434375",
 "Staff, Global Account Sales",
 "Taipei City, Taipei City, Taiwan",
@@ -1728,6 +1719,15 @@
 "Sales Organization",
 "Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
 "https://careers.micron.com/careers/job/44434375"
+],
+[
+"44987151",
+"Staff Market Analyst",
+"Taipei City, Taipei City, Taiwan",
+"2026-10-23",
+"CMBU",
+"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
+"https://careers.micron.com/careers/job/44987151"
 ]
 ],
 "HP": [
@@ -3510,15 +3510,6 @@
 "https://careers.qualcomm.com/careers/job/446721734571"
 ],
 [
-"3097327",
-"Senior/Staff AI Model Optimization Architect (Hsinchu/Taipei)",
-"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
-"2026-09-30",
-"Machine Learning Engineering",
-"Engineering Group, Engineering Group > Machine Learning Engineering",
-"https://careers.qualcomm.com/careers/job/446721334587"
-],
-[
 "3096736",
 "Senior Director, Project Engineering - Taiwan",
 "Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
@@ -3616,6 +3607,15 @@
 "Software Engineering",
 "Engineering Group, Engineering Group > Software Engineering",
 "https://careers.qualcomm.com/careers/job/446721316773"
+],
+[
+"3097327",
+"Senior/Staff AI Model Optimization Architect (Hsinchu/Taipei)",
+"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
+"2026-09-30",
+"Machine Learning Engineering",
+"Engineering Group, Engineering Group > Machine Learning Engineering",
+"https://careers.qualcomm.com/careers/job/446721334587"
 ],
 [
 "3098091",

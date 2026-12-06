@@ -7,7 +7,7 @@
   "qc": 46,
   "az": 41,
   "ts": 12,
-  "dl": 82
+  "dl": 104
  },
  "failed": {},
  "new": {
@@ -17,7 +17,7 @@
   "qc": 0,
   "az": 0,
   "ts": 0,
-  "dl": 0
+  "dl": 22
  },
  "closed": {
   "amd": 0,
@@ -114,7 +114,8 @@
     ]
    ]
   },
-  "dell_found": 82
+  "dell_found": 82,
+  "dell_by_id": 23
  },
  "dell_dropped_not_public": 0
 }
