@@ -7,34 +7,25 @@
   "qc": 46,
   "az": 41,
   "ts": 12,
-  "ar": 2,
   "dl": 82
  },
- "failed": {
-  "nv": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-  "in": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-  "hp": "HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
-  "he": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "bc": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
- },
+ "failed": {},
  "new": {
   "amd": 0,
   "ms": 0,
-  "mi": 9,
+  "mi": 0,
   "qc": 0,
   "az": 0,
   "ts": 0,
-  "ar": 0,
   "dl": 0
  },
  "closed": {
   "amd": 0,
   "ms": 0,
-  "mi": 9,
+  "mi": 0,
   "qc": 0,
   "az": 0,
   "ts": 0,
-  "ar": 1,
   "dl": 0
  },
  "debug": {
@@ -123,16 +114,7 @@
     ]
    ]
   },
-  "arm": [
-   15,
-   18,
-   18,
-   15,
-   18,
-   18
-  ],
-  "arm_skip": 43,
   "dell_found": 82
  },
- "dell_dropped_not_public": 28
+ "dell_dropped_not_public": 0
 }
