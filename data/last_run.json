@@ -11,20 +11,20 @@
  },
  "failed": {},
  "new": {
-  "amd": 0,
+  "amd": 2,
   "ms": 0,
   "mi": 0,
   "qc": 0,
   "az": 0,
   "ts": 0,
-  "dl": 22
+  "dl": 4
  },
  "closed": {
-  "amd": 0,
-  "ms": 0,
+  "amd": 1,
+  "ms": 6,
   "mi": 0,
   "qc": 0,
-  "az": 0,
+  "az": 1,
   "ts": 0,
   "dl": 0
  },
@@ -117,5 +117,5 @@
   "dell_found": 82,
   "dell_by_id": 23
  },
- "dell_dropped_not_public": 0
+ "dell_dropped_not_public": 6
 }
