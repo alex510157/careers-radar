@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-06",
+ "ok": {},
+ "failed": {
+  "az": "ProxyError: HTTPSConnectionPool(host='www.amazon.jobs', port=443): Max retries exceeded with url: /en/search.json?normalized_country_code%5B%5D=TWN&result_limit=100&offset=0 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
+ },
+ "new": {},
+ "closed": {}
+}
