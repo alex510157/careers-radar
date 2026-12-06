@@ -92,11 +92,11 @@ def workday(host, tenant, site, strip_jr=False):
         pass
     seen, out, off = set(), [], 0
     while True:
-        for attempt in range(4):
+        for attempt in range(2):
             r = S.post(base + '/jobs', json={'appliedFacets': {}, 'limit': 20, 'offset': off, 'searchText': 'Taipei'}, headers=hdr, timeout=30)
             if r.status_code != 429:
                 break
-            time.sleep(15 * (attempt + 1))
+            time.sleep(10)
         r.raise_for_status(); j = r.json(); posts = j.get('jobPostings') or []
         for p in posts:
             if p.get('externalPath') in seen:
@@ -137,7 +137,7 @@ def eightfold(host, domain, location='Taiwan'):
                         'url': f'https://{host}/careers/job/{p["id"]}'})
             time.sleep(0.3)
         start += 10
-        if not pos or start >= ((j.get('data') or {}).get('count') or 0) or start > 400:
+        if not pos or start >= ((j.get('data') or {}).get('count') or 0) or start > 900:
             break
     return out
 
@@ -250,12 +250,10 @@ def tesla():
 
 def arm():
     out, seen = [], set()
-    for page in range(1, 6):
-        h = S.get('https://careers.arm.com/search-jobs/Taiwan', params={'p': page}, timeout=30).text
+    for kw, page in [(k, p) for k in ('Taipei', 'Taiwan') for p in (1, 2, 3)]:
+        h = S.get('https://careers.arm.com/search-jobs/' + kw, params={'p': page}, timeout=30).text
         links = set(re.findall(r'href="(/job/[^"]+)"', h))
         DEBUG.setdefault('arm', []).append(len(links))
-        if not links - seen:
-            break
         for path in links - seen:
             seen.add(path)
             ph = S.get('https://careers.arm.com' + path, timeout=30).text
@@ -270,7 +268,7 @@ def arm():
                 locs = locs if isinstance(locs, list) else [locs]
                 ltxt = '; '.join(((l.get('address') or {}).get('addressLocality') or '') for l in locs if isinstance(l, dict))
                 if not keep(jp.get('title'), ltxt):
-                    DEBUG.setdefault('arm_skip', []).append([jp.get('title'), ltxt][:2])
+                    DEBUG['arm_skip'] = DEBUG.get('arm_skip', 0) + 1
                     continue
                 txt = html2text(jp.get('description'))
                 txt = re.split(r'§(Our 10x Mindset|Use of AI|Accommodations|Hybrid Working|Equal Opportunities)', txt)[0]
@@ -289,7 +287,7 @@ FETCH = {
     'he': lambda: workday('hpe.wd5.myworkdayjobs.com', 'hpe', 'Jobsathpe'),
     'bc': lambda: workday('broadcom.wd1.myworkdayjobs.com', 'broadcom', 'External_Career'),
     'ms': lambda: eightfold('apply.careers.microsoft.com', 'microsoft.com'),
-    'mi': lambda: eightfold('careers.micron.com', 'micron.com'),
+    'mi': lambda: eightfold('careers.micron.com', 'micron.com', 'Taipei'),
     'qc': lambda: eightfold('careers.qualcomm.com', 'qualcomm.com'),
     'az': amazon,
     'ts': tesla,
@@ -338,13 +336,15 @@ def main():
         got = {r['id']: r for r in got if r.get('id')}
         if k == 'dl':
             prev = {j['id']: j for j in DL.get('jobs', [])}
-            new_ids = [i for i in got if i not in prev or prev[i].get('cl')]
+            new_ids = [i for i in got if i not in prev or (prev[i].get('cl') and prev[i].get('ext'))]
             jobs = []
             for i, r in got.items():
-                if i in prev and prev[i].get('cl'):
+                if i in prev and prev[i].get('cl') and prev[i].get('ext'):
                     H['rep'][f'dl:{i}'] = TODAY
-                jobs.append({'id': i, 't': r['t'], 'l': r['l'], 'd': r['d'], 'f': r['dept'], 's': r['desc'], 'sg': r.get('sg', '')})
-            gone = [j for i, j in prev.items() if i not in got]
+                jobs.append({'id': i, 't': r['t'], 'l': r['l'], 'd': r['d'], 'f': r['dept'], 's': r['desc'], 'sg': r.get('sg', ''), 'ext': 1})
+            # roles seeded from Dell's internal system that never appeared on the public site are dropped, not marked Closed
+            report.setdefault('dell_dropped_not_public', len([1 for i, j in prev.items() if i not in got and not j.get('ext')]))
+            gone = [j for i, j in prev.items() if i not in got and j.get('ext')]
             for j in gone:
                 j.setdefault('cl', TODAY)
                 if (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(j['cl'])).days <= 60:
