@@ -119,7 +119,7 @@ def workday(host, tenant, site, strip_jr=False):
     return out
 
 
-def eightfold(host, domain, location='Taiwan'):
+def eightfold(host, domain, location='Taiwan', id_is_pid=False):
     S.get(f'https://{host}/careers', timeout=30)
     out, start = [], 0
     while True:
@@ -132,7 +132,7 @@ def eightfold(host, domain, location='Taiwan'):
             if not keep(p.get('name'), locs):
                 continue
             dd = S.get(f'https://{host}/api/pcsx/position_details', params={'position_id': p['id'], 'domain': domain}, timeout=30).json().get('data') or {}
-            out.append({'id': str(p.get('displayJobId') or p['id']), 'pid': str(p['id']), 't': p.get('name'), 'l': locs, 'd': iso(p.get('postedTs')),
+            out.append({'id': str(p['id'] if id_is_pid else (p.get('displayJobId') or p['id'])), 'pid': str(p['id']), 't': p.get('name'), 'l': locs, 'd': iso(p.get('postedTs')),
                         'dept': p.get('department') or '', 'desc': html2text(dd.get('jobDescription') or ''),
                         'url': f'https://{host}/careers/job/{p["id"]}'})
             time.sleep(0.3)
@@ -281,20 +281,18 @@ def arm():
 
 FETCH = {
     'amd': amd,
-    'nv': lambda: workday('nvidia.wd5.myworkdayjobs.com', 'nvidia', 'NVIDIAExternalCareerSite', strip_jr=True),
-    'in': lambda: workday('intel.wd1.myworkdayjobs.com', 'intel', 'External'),
-    'hp': lambda: workday('hp.wd5.myworkdayjobs.com', 'hp', 'ExternalCareerSite'),
-    'he': lambda: workday('hpe.wd5.myworkdayjobs.com', 'hpe', 'Jobsathpe'),
-    'bc': lambda: workday('broadcom.wd1.myworkdayjobs.com', 'broadcom', 'External_Career'),
     'ms': lambda: eightfold('apply.careers.microsoft.com', 'microsoft.com'),
-    'mi': lambda: eightfold('careers.micron.com', 'micron.com', 'Taipei'),
+    'mi': lambda: eightfold('careers.micron.com', 'micron.com', 'Taipei', id_is_pid=True),
     'qc': lambda: eightfold('careers.qualcomm.com', 'qualcomm.com'),
     'az': amazon,
     'ts': tesla,
-    'ar': arm,
     'dl': dell,
 }
-# Google, Meta, Apple, Lenovo, Cisco: no reliable public API for a plain script -> kept from the Claude version.
+# Not fetched here (kept from the Claude version):
+#  - NVIDIA, Intel, HP, HPE, Broadcom (Workday): blocked from GitHub's servers (HTTP 429 / challenge page), tested 2026-12-06.
+#    workday() is kept so it can be re-enabled: add e.g. 'nv': lambda: workday('nvidia.wd5.myworkdayjobs.com', 'nvidia', 'NVIDIAExternalCareerSite', strip_jr=True)
+#  - Arm: search pages don't paginate for a script, so roles would be wrongly marked Closed. arm() kept for later.
+#  - Google, Meta, Apple, Lenovo, Cisco: no public API usable by a plain script.
 ARR = {'amd': 'AMD', 'nv': 'NV', 'gg': 'GG', 'ms': 'MS', 'ap': 'AP', 'mt': 'MT', 'in': 'IN', 'mi': 'MI', 'hp': 'HP', 'he': 'HE',
        'ln': 'LN', 'cs': 'CS', 'az': 'AZ', 'ts': 'TS', 'ar': 'AR', 'qc': 'QC', 'bc': 'BC'}
 
