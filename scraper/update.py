@@ -202,6 +202,21 @@ def dell():
             if not reqs or off >= (it.get('TotalJobsCount') or 0):
                 break
     DEBUG['dell_found'] = len(allreqs)
+    # Some 'Internal and External' roles don't show up in the public keyword search but their public job page works:
+    # check every id we have seen before and keep the ones whose public detail page still answers.
+    try:
+        known = set(json.load(open('data/dell_known_ids.json')))
+    except (OSError, ValueError):
+        known = set()
+    extra = []
+    for i in sorted(known - seen):
+        d = (S.get(f'{base}/recruitingCEJobRequisitionDetails', params={'expand': 'all', 'onlyData': 'true', 'finder': f'ById;Id="{i}",siteNumber=CX_1'}, timeout=30).json().get('items') or [{}])[0]
+        if d.get('Title'):
+            extra.append({'Id': i, 'Title': d['Title'], 'PrimaryLocation': d.get('PrimaryLocation') or '', 'PrimaryLocationCountry': d.get('PrimaryLocationCountry'),
+                          'PostedDate': d.get('ExternalPostedStartDate'), 'JobFunction': d.get('JobFunction') or d.get('Category') or ''})
+        time.sleep(0.3)
+    DEBUG['dell_by_id'] = len(extra)
+    allreqs += extra
     if True:
         for x in allreqs:
             loc = x.get('PrimaryLocation') or ''
@@ -221,6 +236,10 @@ def dell():
             out.append({'id': str(x['Id']), 't': x.get('Title'), 'l': 'New Taipei' if 'new taipei' in loc.lower() else 'Taipei', 'd': iso(x.get('PostedDate')),
                         'dept': x.get('JobFunction') or '', 'desc': txt, 'sg': 'ISG' if isg and not csg else 'CSG' if csg and not isg else ''})
             time.sleep(0.3)
+    try:
+        json.dump(sorted(known | {o['id'] for o in out}), open('data/dell_known_ids.json', 'w'))
+    except OSError:
+        pass
     return out
 
 
