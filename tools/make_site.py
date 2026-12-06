@@ -1,6 +1,7 @@
 """Build site/index.html + data/arrays.json from a copy of the Claude Radar page.
-usage: python3 tools/make_site.py radar_index.html
-Run again whenever the Claude version's page code changes (data is kept from data/arrays.json if it exists)."""
+usage: python3 tools/make_site.py radar_index.html            # page code only; keeps data/arrays.json
+       python3 tools/make_site.py radar_index.html --sync DIR  # full sync: page + all data from the Claude version
+DIR holds the Claude version's desc.json, history.json and dell.json."""
 import json, os, re, sys
 NAMES = ['AMD','NV','GG','MS','AP','MT','IN','MI','HP','HE','LN','CS','AZ','TS','AR','QC','BC']
 src = open(sys.argv[1], encoding='utf8').read()
@@ -38,6 +39,21 @@ out = out.replace('<script>', '<script src="data.js"></script>\n<script>', 1)
 out = out.replace('<title>', '<title>[備用版] ', 1)
 os.makedirs('site', exist_ok=True); os.makedirs('data', exist_ok=True)
 open('site/index.html', 'w', encoding='utf8').write(out)
-if not os.path.exists('data/arrays.json'):
+sync = '--sync' in sys.argv
+if sync or not os.path.exists('data/arrays.json'):
     json.dump(data, open('data/arrays.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
+if sync:
+    import shutil
+    d = sys.argv[sys.argv.index('--sync') + 1]
+    for f in ('desc.json', 'history.json', 'dell.json'):
+        shutil.copyfile(os.path.join(d, f), os.path.join('site', f))
+    try:
+        known = set(json.load(open('data/dell_known_ids.json')))
+    except (OSError, ValueError):
+        known = set()
+    known |= {str(j['id']) for j in json.load(open('site/dell.json', encoding='utf8')).get('jobs', [])}
+    json.dump(sorted(known), open('data/dell_known_ids.json', 'w'))
+    raw = {k: data[k] for k in NAMES + ['INU', 'ASOF']}
+    open('site/data.js', 'w', encoding='utf8').write('var RAW=' + json.dumps(raw, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    print('synced data from the Claude version, ASOF', data['ASOF'])
 print('site/index.html', len(out), {k: len(v) for k, v in data.items() if isinstance(v, (list, dict))})

@@ -3,7 +3,8 @@
 這是 Claude 版「Taiwan Tech Careers Radar」的備用版本，放在 GitHub 免費執行，不需要 Claude 訂閱。
 
 - 網頁：https://alex510157.github.io/careers-radar/
-- 每週五早上 06:17（台灣時間）自動更新一次，也可以到 **Actions → Weekly refresh → Run workflow** 手動執行。
+- 每週四 Claude 版更新完後，會把全部 18 家的資料與最新網頁同步到這裡（`tools/make_site.py --sync`），推上來後自動部署。
+- 每週五早上 06:17（台灣時間）GitHub 再自己補抓 7 家（萬一週四沒同步也有基本更新），也可以到 **Actions → Weekly refresh → Run workflow** 手動執行。
 - 主要版本仍然是 Claude 版；這裡只在 Claude 版不能用時備用。
 
 ## 會自動更新的公司（7 家，2026-12-06 實測）

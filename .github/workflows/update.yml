@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ['scraper/**', '.github/workflows/**', 'tools/**']
+    paths: ['scraper/**', '.github/workflows/**', 'tools/**', 'site/**', 'data/**']
 
 permissions:
   contents: write
