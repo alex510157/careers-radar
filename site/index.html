@@ -102,6 +102,7 @@ header.hero:after{content:"";position:absolute;right:-60px;top:-60px;width:220px
 td.d{white-space:normal!important;min-width:92px;max-width:120px}td.d .pill{margin-left:0;margin-top:2px;display:inline-block}td.t{min-width:220px!important}.wrap table td .di{width:118px}
 .apc{white-space:nowrap}.apc .di{margin-left:6px;width:122px}
 @media(max-width:1180px){td.id,th.cid{display:none}.wrap table th,.wrap table td{padding-left:7px!important;padding-right:7px!important}td.t{min-width:190px!important}.apc .di{width:112px}}
+th.s{cursor:pointer;user-select:none}th.s:hover{color:var(--ac)}th.s.on{color:var(--ac)}th.s .sa{opacity:.45;font-size:.85em}th.s.on .sa{opacity:1}.xsrow{justify-content:flex-end}@media(max-width:700px){.xsrow .ssel{flex:1}}
 .cur{display:none}
 @media(max-width:700px){
 .tabs{display:block;padding:6px 0 10px}
@@ -488,6 +489,10 @@ function fitHeader(hd){var en=LANG==='en';
 
 function allOpen(){var a=[];KEYS.forEach(function(k){(DB[k]||[]).forEach(function(r){if(!r.cl)a.push({k:k,r:r})})});return a}
 function xpass(x){if(S.xc&&Object.keys(S.xc).length&&!S.xc[x.k])return false;return true}
+
+function sortTh(label,key,st,def){var on=S[st]&&S[st][0]===key,h=el('th','s'+(on?' on':''),label);h.appendChild(el('span','sa',on?(S[st][1]>0?' ▲':' ▼'):' ⇅'));h.title=LANG==='en'?'Click to sort':'點一下排序';h.onclick=function(){if(on)S[st]=[key,-S[st][1]];else S[st]=[key,def||1];PROF.so=PROF.so||{};PROF.so[st]=S[st];saveProf();draw()};return h}
+function sortPick(st,opts){var en=LANG==='en',s=document.createElement('select');s.className='g ssel';var cur=S[st]?S[st][0]+'|'+S[st][1]:'def|1';opts.forEach(function(o){var op=document.createElement('option');op.value=o[0];op.textContent=(en?'Sort: ':'排序：')+(en?o[2]:o[1]);if(o[0]===cur)op.selected=true;s.appendChild(op)});s.onchange=function(){var p=s.value.split('|');S[st]=p[0]==='def'?null:[p[0],+p[1]];PROF.so=PROF.so||{};PROF.so[st]=S[st];saveProf();draw()};return s}
+function cmpBy(get,dir){return function(a,b){var x=get(a),y=get(b);if(x==null)x='';if(y==null)y='';if(x===''&&y!=='')return 1;if(y===''&&x!=='')return -1;return (x<y?-1:x>y?1:0)*dir}}
 function xview(){var root=$('view'),w=el('div');w.style.cssText='display:flex;flex-direction:column;gap:10px';var en=LANG==='en',m=S.tab,list=allOpen(),hd=el('div','xhd');
  if(m==='new'){list=list.filter(function(x){return isNew(x.r)});hd.appendChild(el('b',null,newLbl()));hd.appendChild(el('span','sub',LANG==='en'?'Roles posted within the chosen window across all companies. Google, Meta and some Lenovo roles have no posting date; for those, the first date our weekly refresh saw them is used (roles appearing after '+FS0+').':'全部公司在你選的天數內上架的職缺。Google、Meta 與部分 Lenovo 官網沒有上架日，改用每週更新第一次看到的日期（'+FS0+' 之後新出現的職缺才有）。'));var nr=el('div','chips');nr.appendChild(el('b',null,LANG==='en'?'Window':'區間'));[3,7,14,30].forEach(function(n){var c=el('button','chip',n+(LANG==='en'?' days':' 天'));c.setAttribute('aria-pressed',ND()===n);c.onclick=function(){PROF.nd=n;saveProf();draw()};nr.appendChild(c)});var ni=el('input','ndin');ni.type='number';ni.min=1;ni.max=365;ni.placeholder=LANG==='en'?'Custom days':'自訂天數';if([3,7,14,30].indexOf(ND())<0)ni.value=ND();ni.onchange=function(){var v=parseInt(ni.value,10);if(v>0&&v<=365){PROF.nd=v;saveProf();draw()}};nr.appendChild(ni);hd.appendChild(nr)}
  else if(m==='q'){var q=(S.gq||'').trim().toLowerCase(),ws=q.split(/\s+/).filter(Boolean);list=ws.length?list.filter(function(x){var h=(x.r.t+' '+x.r.id+' '+x.r.l+' '+CO[x.k].name+' '+(x.r.f||'')+' '+(x.r.s||'')).toLowerCase();return ws.every(function(wd){return h.indexOf(wd)>=0})}):[];
@@ -496,9 +501,11 @@ function xview(){var root=$('view'),w=el('div');w.style.cssText='display:flex;fl
  if(m!=='q'&&m!=='fit')list.sort(function(a,b){return (b.r.d||'')>(a.r.d||'')?1:(b.r.d||'')<(a.r.d||'')?-1:0});
  if(!S.sh)list=list.filter(function(x){return !hid(x)});var full=list;w.appendChild(hd);
  var cc={};full.forEach(function(x){cc[x.k]=(cc[x.k]||0)+1});var cr=el('div','chips');cr.appendChild(el('b',null,TX('公司')));if(!S.xc)S.xc={};KEYS.filter(function(k){return cc[k]}).forEach(function(k){var c=el('button','chip xco');c.appendChild(mini(k));c.appendChild(document.createTextNode(' '+cc[k]));c.title=CO[k].name;c.style.setProperty('--c',CO[k].c);c.setAttribute('aria-pressed',!!S.xc[k]);c.onclick=function(){if(S.xc[k])delete S.xc[k];else S.xc[k]=1;draw()};cr.appendChild(c)});if(full.length)w.appendChild(cr);
- list=full.filter(xpass);function pri(x){return (PIN.f&&FAV[fk(x.k,x.r)])||(PIN.a&&APP[fk(x.k,x.r)])?0:1}list=list.map(function(x,i){x.i=i;return x}).sort(function(a,b){return pri(a)-pri(b)||a.i-b.i});
+ var XST='x'+m;if(S[XST]===undefined)S[XST]=(PROF.so||{})[XST]||null;var XG={co:function(x){return CO[x.k].name},d:function(x){return x.r.d},t:function(x){return (x.r.t||'').toLowerCase()},f:function(x){return x.r.f},lv:function(x){return x.r.lv},l:function(x){return x.r.l}};
+ list=full.filter(xpass);function pri(x){return (PIN.f&&FAV[fk(x.k,x.r)])||(PIN.a&&APP[fk(x.k,x.r)])?0:1}list=list.map(function(x,i){x.i=i;return x});var XS=S[XST]&&XG[S[XST][0]]?cmpBy(XG[S[XST][0]],S[XST][1]):null;list.sort(function(a,b){return pri(a)-pri(b)||(XS?XS(a,b):0)||a.i-b.i});
+ var xsr=el('div','srow xsrow');xsr.appendChild(sortPick(XST,[['def|1',m==='new'?'預設（上架日 新→舊）':m==='fit'?'預設（符合程度）':'預設（職稱符合優先）','Default'],['d|-1','上架日：新→舊','Posted: newest'],['d|1','上架日：舊→新','Posted: oldest'],['co|1','公司','Company'],['t|1','職稱 A→Z','Title A→Z'],['f|1','職能','Function'],['lv|1','層級','Level'],['l|1','地點','Location']]));w.appendChild(xsr);
  w.appendChild(el('div','cnt',TX('顯示 ')+list.length+' / '+full.length));
- var wr=el('div','wrap'),tbl=el('table'),thd=el('thead'),tr0=el('tr');['★','Applied',TX('公司'),TX('上架日'),TX('職稱'),TX('職能'),TX('層級'),TX('地點')].concat(m==='fit'?[TX('符合關鍵字')]:[]).forEach(function(h){tr0.appendChild(el('th',null,h))});thd.appendChild(tr0);tbl.appendChild(thd);var tb=el('tbody'),mc=el('div','mc');
+ var wr=el('div','wrap'),tbl=el('table'),thd=el('thead'),tr0=el('tr');tr0.appendChild(el('th',null,'★'));tr0.appendChild(el('th',null,'Applied'));[[TX('公司'),'co',1],[TX('上架日'),'d',-1],[TX('職稱'),'t',1],[TX('職能'),'f',1],[TX('層級'),'lv',1],[TX('地點'),'l',1]].forEach(function(c){tr0.appendChild(sortTh(c[0],c[1],XST,c[2]))});if(m==='fit')tr0.appendChild(el('th',null,TX('符合關鍵字')));thd.appendChild(tr0);tbl.appendChild(thd);var tb=el('tbody'),mc=el('div','mc');
  list.slice(0,400).forEach(function(x){var k=x.k,r=x.r,fid=fk(k,r),on=!!FAV[fid],a=age(r);
   function star(){var b=el('button','star'+(on?' on':''),on?'★':'☆');b.onclick=function(e){e.stopPropagation();if(FAV[fid])delete FAV[fid];else FAV[fid]=1;saveFav();draw()};return b}
   function nob(){var h=!!PROF.hide[fid],b=el('button','nob'+(h?' on':''),h?'↺':'⊘');b.title=h?(LANG==='en'?'Undo not interested':'取消不感興趣'):(LANG==='en'?'Not interested':'不感興趣，之後不再列出');b.onclick=function(e){e.stopPropagation();if(PROF.hide[fid])delete PROF.hide[fid];else PROF.hide[fid]=today();saveProf();draw()};return b}
@@ -628,8 +635,10 @@ function tracker(){var root=$('view'),w=el('div');w.style.cssText='display:flex;
  var di=el('input');di.type='date';di.value=today();f.appendChild(di);
  var ex=el('button','g',en?'⬇ Export CSV (Excel)':'⬇ 匯出 Excel（CSV）');ex.onclick=trCSV;var ad=el('button','g',en?'+ Add':'+ 新增');ad.onclick=function(){if(!inp.t.value.trim())return;MAN.push({co:inp.co.value.trim(),t:inp.t.value.trim(),id:inp.id.value.trim(),d:di.value||today(),st:'Applied',note:''});saveMan();draw()};f.appendChild(ad);f.appendChild(ex);w.appendChild(f);
  var fl=el('div','chips');fl.appendChild(el('b',null,en?'Status':'狀態'));if(!S.ts)S.ts={};STS.forEach(function(x){var c=el('button','chip',x+' '+rs.filter(function(r){return trSt(r)===x}).length);c.setAttribute('aria-pressed',!!S.ts[x]);c.onclick=function(){if(S.ts[x])delete S.ts[x];else S.ts[x]=1;draw()};fl.appendChild(c)});w.appendChild(fl);
- rs=rs.filter(function(r){return !Object.keys(S.ts).length||S.ts[trSt(r)]}).sort(function(a,b){return a.d<b.d?1:a.d>b.d?-1:0});
- var wr=el('div','wrap tkw'),tbl=el('table','tk'),th0=el('thead'),tr0=el('tr');[en?'Company':'公司','Job ID',TX('職稱'),'Applied on',en?'Status':'狀態',en?'Interview':'面試日',en?'Days':'天數',en?'Note':'備註',''].forEach(function(h){tr0.appendChild(el('th',null,h))});th0.appendChild(tr0);tbl.appendChild(th0);var tb=el('tbody');
+ if(S.tks===undefined)S.tks=(PROF.so||{}).tks||null;var TG={co:function(r){return r.co},id:function(r){return r.id},t:function(r){return (r.t||'').toLowerCase()},d:function(r){return r.d},st:function(r){return STS.indexOf(trSt(r))},iv:function(r){return trO(r).iv||''},dy:function(r){var v=trDays(r);return v==null?'':v}};
+ rs=rs.filter(function(r){return !Object.keys(S.ts).length||S.ts[trSt(r)]}).sort(S.tks&&TG[S.tks[0]]?cmpBy(TG[S.tks[0]],S.tks[1]):function(a,b){return a.d<b.d?1:a.d>b.d?-1:0});
+ var tsr=el('div','srow xsrow');tsr.appendChild(sortPick('tks',[['def|1','預設（投遞日 新→舊）','Default (applied, newest)'],['d|1','投遞日：舊→新','Applied: oldest'],['co|1','公司','Company'],['t|1','職稱 A→Z','Title A→Z'],['st|1','狀態','Status'],['iv|1','面試日：近→遠','Interview: soonest'],['dy|-1','天數：多→少','Days: most']]));w.appendChild(tsr);
+ var wr=el('div','wrap tkw'),tbl=el('table','tk'),th0=el('thead'),tr0=el('tr');[[en?'Company':'公司','co',1],['Job ID','id',1],[TX('職稱'),'t',1],['Applied on','d',-1],[en?'Status':'狀態','st',1],[en?'Interview':'面試日','iv',1],[en?'Days':'天數','dy',-1]].forEach(function(c){tr0.appendChild(sortTh(c[0],c[1],'tks',c[2]))});tr0.appendChild(el('th',null,en?'Note':'備註'));tr0.appendChild(el('th',null,''));th0.appendChild(tr0);tbl.appendChild(th0);var tb=el('tbody');
  rs.forEach(function(r){var tr=el('tr');tr.appendChild(el('td',null,r.co));tr.appendChild(el('td','id',r.id));var tct=el('td','t',r.t);if(!r.man&&r.r)tct.appendChild(badges(r.k,r.r));tr.appendChild(tct);
   var dc=el('td'),d=el('input','di');d.type='date';d.value=r.d||'';d.onchange=function(){if(r.man){MAN[r.mi].d=d.value;saveMan()}else if(d.value){APP[r.fid]=d.value;saveApp()}draw()};dc.appendChild(d);tr.appendChild(dc);
   var sc=el('td'),sel=el('select');STS.forEach(function(x){var o=el('option',null,x);o.value=x;sel.appendChild(o)});sel.value=trSt(r);sel.className='st-'+sel.value;sel.onchange=function(){var o=trO(r);o.st=sel.value;o.sd=sel.value==='Applied'?'':today();trSave(r);draw()};sc.appendChild(sel);if(trO(r).sd&&trSt(r)!=='Applied')sc.appendChild(el('div','sdl',trO(r).sd));tr.appendChild(sc);
@@ -679,7 +688,7 @@ function mergeIn(c){var m={fav:Object.assign({},FAV,c.fav||{}),app:Object.assign
 /* theme */
 function dark(){var t=document.documentElement.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 function th(){$('theme').textContent=dark()?TX('☀ 淺色背景'):TX('☾ 深色背景')}
-try{var sv=localStorage.getItem('tech-jobs-theme');if(sv)document.documentElement.setAttribute('data-theme',sv)}catch(e){}
+try{var sv=localStorage.getItem('tech-jobs-theme');document.documentElement.setAttribute('data-theme',sv||'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}
 $('theme').onclick=function(){var n=dark()?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tech-jobs-theme',n)}catch(e){}th();pushCloud()};
 $('logoMode').onclick=function(){LM=LM==='img'?'mark':'img';try{localStorage.setItem('tech-jobs-logo',LM)}catch(e){}th();draw();pushCloud()};
 $('lang').onclick=function(){LANG=LANG==='en'?'zh':'en';try{localStorage.setItem('tech-jobs-lang',LANG)}catch(e){}th();draw();pushCloud()};
@@ -690,6 +699,3 @@ fetch('desc.json').then(function(r){return r.json()}).then(function(m){KEYS.forE
 </script>
 </body>
 </html>
-
-
-</body></html>
