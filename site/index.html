@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html data-theme="light" lang="zh-Hant">
+<html data-jt="light" lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>[備用版] Taiwan Tech Careers Radar</title>
 <style>
+:root[data-jt=light]{color-scheme:light!important}:root[data-jt=dark]{color-scheme:dark!important}
 :root{--bg:#f3f5f8;--sf:#fff;--ink:#131a24;--mu:#5a6575;--ln:#e1e5ec;--ac:#4a4fd8;--as:#ecebfd;--hv:#f4f3fe;--old:#b45309;--ob:#fff4e0;--star:#d99a00;--new:#0b6a60;--nb:#dcf1ee;--sh:0 8px 30px rgba(15,30,60,.16);color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10151c;--sf:#18202a;--ink:#e8edf4;--mu:#98a4b5;--ln:#2a3441;--ac:#8f9bff;--as:#222650;--hv:#1d2236;--old:#ffb454;--ob:#3a2a12;--star:#ffd15c;--new:#8fe0d5;--nb:#12403b;--sh:0 8px 30px rgba(0,0,0,.5);color-scheme:dark}}
-:root[data-theme=dark]{--bg:#10151c;--sf:#18202a;--ink:#e8edf4;--mu:#98a4b5;--ln:#2a3441;--ac:#8f9bff;--as:#222650;--hv:#1d2236;--old:#ffb454;--ob:#3a2a12;--star:#ffd15c;--new:#8fe0d5;--nb:#12403b;--sh:0 8px 30px rgba(0,0,0,.5);color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-jt=light]){--bg:#10151c;--sf:#18202a;--ink:#e8edf4;--mu:#98a4b5;--ln:#2a3441;--ac:#8f9bff;--as:#222650;--hv:#1d2236;--old:#ffb454;--ob:#3a2a12;--star:#ffd15c;--new:#8fe0d5;--nb:#12403b;--sh:0 8px 30px rgba(0,0,0,.5);color-scheme:dark}}
+:root[data-jt=dark]{--bg:#10151c;--sf:#18202a;--ink:#e8edf4;--mu:#98a4b5;--ln:#2a3441;--ac:#8f9bff;--as:#222650;--hv:#1d2236;--old:#ffb454;--ob:#3a2a12;--star:#ffd15c;--new:#8fe0d5;--nb:#12403b;--sh:0 8px 30px rgba(0,0,0,.5);color-scheme:dark}
 a.g{text-decoration:none;display:inline-block;line-height:1.5}
 *{box-sizing:border-box}html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
@@ -51,8 +52,8 @@ header.hero:after{content:"";position:absolute;right:-60px;top:-60px;width:220px
 
 .pill.fc{background:hsl(var(--h) 70% 92%);color:hsl(var(--h) 60% 27%)}
 .pill.lv.l1{background:#dcf1ee;color:#0b6a60}.pill.lv.l2{background:#e3e8f4;color:#2c3e78;font-weight:600}.pill.lv.l3{background:#ece4f7;color:#4a2a82;font-weight:700}
-:root[data-theme=dark] .pill.fc{background:hsl(var(--h) 35% 22%);color:hsl(var(--h) 80% 82%)}:root[data-theme=dark] .pill.lv.l1{background:#12403b;color:#8fe0d5}:root[data-theme=dark] .pill.lv.l2{background:#25304f;color:#b7c6f2}:root[data-theme=dark] .pill.lv.l3{background:#33264d;color:#d6c3f5}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pill.fc{background:hsl(var(--h) 35% 22%);color:hsl(var(--h) 80% 82%)}:root:not([data-theme=light]) .pill.lv.l1{background:#12403b;color:#8fe0d5}:root:not([data-theme=light]) .pill.lv.l2{background:#25304f;color:#b7c6f2}:root:not([data-theme=light]) .pill.lv.l3{background:#33264d;color:#d6c3f5}}
+:root[data-jt=dark] .pill.fc{background:hsl(var(--h) 35% 22%);color:hsl(var(--h) 80% 82%)}:root[data-jt=dark] .pill.lv.l1{background:#12403b;color:#8fe0d5}:root[data-jt=dark] .pill.lv.l2{background:#25304f;color:#b7c6f2}:root[data-jt=dark] .pill.lv.l3{background:#33264d;color:#d6c3f5}
+@media(prefers-color-scheme:dark){:root:not([data-jt=light]) .pill.fc{background:hsl(var(--h) 35% 22%);color:hsl(var(--h) 80% 82%)}:root:not([data-jt=light]) .pill.lv.l1{background:#12403b;color:#8fe0d5}:root:not([data-jt=light]) .pill.lv.l2{background:#25304f;color:#b7c6f2}:root:not([data-jt=light]) .pill.lv.l3{background:#33264d;color:#d6c3f5}}
 .tab .n.na{background:#9aa4b2}.cur .n.na{background:#9aa4b2}
 .tab.ed,.tab.ed *{-webkit-user-drag:none}.tab.ed{cursor:grab;user-select:none;-webkit-user-select:none}.tab.drag{z-index:9;opacity:.92;box-shadow:0 10px 24px rgba(0,0,0,.28);transition:none;cursor:grabbing}.tab.tgt{outline:2px dashed var(--ac);outline-offset:2px}.edh{flex-basis:100%;width:100%;font-size:12.5px;color:var(--ac);padding:0 2px;grid-column:1/-1}
 .tab.ed .mvb{display:none}
@@ -68,9 +69,9 @@ header.hero:after{content:"";position:absolute;right:-60px;top:-60px;width:220px
 .stc{white-space:nowrap}.nob{border:0;background:transparent;color:var(--mu);cursor:pointer;font-size:14px;padding:0 4px;opacity:.55}.nob:hover,.nob.on{opacity:1;color:#b45309}
 .fbox{display:flex;flex-direction:column;gap:8px;padding:12px 14px}.kwl{min-width:52px;font-size:12.5px;color:var(--mu)}.kw.kx{background:#fde8e8;color:#9b1c1c}.kw.ksg{border:1px dashed var(--ac);background:transparent;cursor:pointer;padding:3px 11px}.kw.ksg small{opacity:.7;margin-left:3px}.pill.fsel{cursor:pointer}.pill.fsel[aria-pressed=true]{outline:2px solid currentColor}
 .pdet summary{cursor:pointer;font-size:13px;color:var(--ac);font-weight:600;padding:2px 0}.pdet[open] summary{margin-bottom:6px}.fpv{font-size:12.5px;color:var(--mu);line-height:1.6}.cki{border:1px solid var(--ln);border-radius:10px;padding:9px 12px;font:inherit;background:var(--sf);color:var(--ink);max-width:560px}.fsu{display:flex;flex-direction:column;gap:10px;padding:18px}.fpk{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.chip.fpc{width:auto;padding:0 14px;height:36px}.gpri{background:var(--ac)!important;color:#fff!important;border-color:var(--ac)!important;padding:8px 22px}
-:root[data-theme=dark] .kw.kx{background:#4a1d1d;color:#f8b4b4}
+:root[data-jt=dark] .kw.kx{background:#4a1d1d;color:#f8b4b4}
 .bdg{display:inline-flex;gap:4px;margin-left:6px;vertical-align:middle;flex-wrap:wrap}.bdg:empty{display:none}.pill.dup{background:#fff4d6;color:#8a5a00}.pill.rep{background:#e0f2fe;color:#075985}.pill.chg{background:#ede9fe;color:#5b21b6}.fresh{font-size:12px;color:var(--mu)}.fresh.stale{color:#b45309;font-weight:600}
-:root[data-theme=dark] .pill.dup{background:#4a3a10;color:#fcd98a}:root[data-theme=dark] .pill.rep{background:#0c3550;color:#9fd8ff}:root[data-theme=dark] .pill.chg{background:#35255e;color:#d6c8ff}
+:root[data-jt=dark] .pill.dup{background:#4a3a10;color:#fcd98a}:root[data-jt=dark] .pill.rep{background:#0c3550;color:#9fd8ff}:root[data-jt=dark] .pill.chg{background:#35255e;color:#d6c8ff}
 .ndin{width:110px;height:30px;border:1px solid var(--ln);border-radius:999px;padding:0 12px;background:var(--sf);color:var(--ink);font:inherit;font-size:13px}.minib{display:inline-flex;align-items:center;justify-content:center;width:66px;height:28px;background:#fff;border-radius:6px;border:1px solid var(--ln);box-sizing:border-box;vertical-align:middle;flex:none}.minib img{max-width:58px;max-height:22px;object-fit:contain;display:block}
 .salbars{display:flex;flex-direction:column;gap:6px}.salrow{display:grid;grid-template-columns:150px 1fr 96px;gap:4px 10px;align-items:center}.sallg{display:flex;align-items:center;gap:6px;font-size:12.5px;white-space:nowrap;overflow:hidden}.salbw{height:12px;background:var(--bg);border-radius:6px;overflow:hidden}.salbar{height:100%;background:linear-gradient(90deg,#5ee7ff,#4f7cff,#b44dff);border-radius:6px}.salinf{grid-column:2/4;display:flex;gap:6px;align-items:center;font-size:11.5px;color:var(--mu);flex-wrap:wrap;margin-top:-2px}.salnote{font-size:12.5px;color:var(--mu);display:flex;flex-direction:column;gap:3px;border-top:1px dashed var(--ln);padding-top:8px}@media(max-width:700px){.salrow{grid-template-columns:110px 1fr 80px}.sallg span{display:none}}
 .nagrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}.nap{display:flex;flex-direction:column;gap:6px}.nar{display:grid;grid-template-columns:150px 1fr 40px;gap:8px;align-items:center;font-size:12.5px}.nal{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nan{text-align:right;font-variant-numeric:tabular-nums;color:var(--mu)}
@@ -663,8 +664,8 @@ function stats(){var root=$('view'),w=el('div');w.style.cssText='display:flex;fl
 
 /* cloud sync (per-user private doc; falls back to this browser only) */
 var CLOUD=null,SYNC='local',lastJson='',pushT=null,pushing=false;
-var RS=0;function curSet(){return {prof:PROF,fit:FITKW,ord:KEYS,pin:PIN,lm:LM,th2:(function(){try{return localStorage.getItem('tech-jobs-theme2')||''}catch(e){return ''}})(),lang:LANG}}
-function applySet(o){if(!o)return;try{if(o.prof){PROF=Object.assign({fp:0,packs:[],fx:[],flv:[],ffn:[],hide:{},nd:7},o.prof);localStorage.setItem('tech-jobs-prof',JSON.stringify(PROF))}if(o.fit&&o.fit.length)FITKW=o.fit.slice();if(o.ord&&o.ord.length){var n=o.ord.filter(function(k){return KEYS0.indexOf(k)>=0});KEYS0.forEach(function(k){if(n.indexOf(k)<0)n.push(k)});KEYS=n}if(o.pin)PIN={f:o.pin.f?1:0,a:o.pin.a?1:0};if(o.th2==='dark'||o.th2==='light')document.documentElement.setAttribute('data-theme',o.th2);if(o.lm)LM=o.lm;if(o.lang)LANG=o.lang;
+var RS=0;function curSet(){return {prof:PROF,fit:FITKW,ord:KEYS,pin:PIN,lm:LM,th2:window.THEME||'',lang:LANG}}
+function applySet(o){if(!o)return;try{if(o.prof){PROF=Object.assign({fp:0,packs:[],fx:[],flv:[],ffn:[],hide:{},nd:7},o.prof);localStorage.setItem('tech-jobs-prof',JSON.stringify(PROF))}if(o.fit&&o.fit.length)FITKW=o.fit.slice();if(o.ord&&o.ord.length){var n=o.ord.filter(function(k){return KEYS0.indexOf(k)>=0});KEYS0.forEach(function(k){if(n.indexOf(k)<0)n.push(k)});KEYS=n}if(o.pin)PIN={f:o.pin.f?1:0,a:o.pin.a?1:0};if(o.th2==='dark'||o.th2==='light'){window.THEME=o.th2;document.documentElement.setAttribute('data-jt',o.th2)}if(o.lm)LM=o.lm;if(o.lang)LANG=o.lang;
  localStorage.setItem('tech-jobs-fitkw',JSON.stringify(FITKW));localStorage.setItem('tech-jobs-order',JSON.stringify(KEYS));localStorage.setItem('tech-jobs-pin',JSON.stringify(PIN));localStorage.setItem('tech-jobs-logo',LM);if(o.th2==='dark'||o.th2==='light')localStorage.setItem('tech-jobs-theme2',o.th2);localStorage.setItem('tech-jobs-lang',LANG)}catch(e){}try{th()}catch(e){}}
 function stateJson(){return JSON.stringify({fav:FAV,app:APP,trk:TRK,man:MAN,rs:RS,set:curSet()})}
 function restoreOnce(){if(RS)return;RS=1;pushCloud()}
@@ -686,10 +687,10 @@ function mergeIn(c){var m={fav:Object.assign({},FAV,c.fav||{}),app:Object.assign
   if(s.exists&&!(s.metadata&&s.metadata.hasPendingWrites)){var j=(s.data()||{}).json;if(j&&j!==lastJson&&j!==stateJson())adopt(j)}},
   function(){SYNC='local';CLOUD=null;syncLbl()})}catch(e){SYNC='local';syncLbl()}})();
 /* theme */
-function dark(){var t=document.documentElement.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function dark(){var t=document.documentElement.getAttribute('data-jt');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 function th(){$('theme').textContent=dark()?TX('☀ 淺色背景'):TX('☾ 深色背景')}
-try{var sv=localStorage.getItem('tech-jobs-theme2');document.documentElement.setAttribute('data-theme',sv==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}
-$('theme').onclick=function(){var n=dark()?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tech-jobs-theme2',n)}catch(e){}th();pushCloud()};
+window.THEME=window.THEME||'';try{var sv=localStorage.getItem('tech-jobs-theme2');if(sv==='dark'||sv==='light')window.THEME=sv}catch(e){}document.documentElement.setAttribute('data-jt',window.THEME==='dark'?'dark':'light');
+$('theme').onclick=function(){var n=dark()?'light':'dark';window.THEME=n;document.documentElement.setAttribute('data-jt',n);try{localStorage.setItem('tech-jobs-theme2',n)}catch(e){}th();pushCloud()};
 $('logoMode').onclick=function(){LM=LM==='img'?'mark':'img';try{localStorage.setItem('tech-jobs-logo',LM)}catch(e){}th();draw();pushCloud()};
 $('lang').onclick=function(){LANG=LANG==='en'?'zh':'en';try{localStorage.setItem('tech-jobs-lang',LANG)}catch(e){}th();draw();pushCloud()};
 th();S.key='d';draw();
