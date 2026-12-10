@@ -2,31 +2,31 @@
  "date": "2026-12-10",
  "ok": {
   "amd": 27,
-  "ms": 17,
+  "ms": 16,
   "mi": 9,
-  "qc": 49,
+  "qc": 50,
   "az": 41,
   "ts": 11,
-  "dl": 107
+  "dl": 106
  },
  "failed": {},
  "new": {
   "amd": 0,
   "ms": 0,
   "mi": 0,
-  "qc": 0,
+  "qc": 1,
   "az": 0,
   "ts": 0,
   "dl": 0
  },
  "closed": {
   "amd": 0,
-  "ms": 6,
+  "ms": 7,
   "mi": 0,
   "qc": 0,
   "az": 0,
   "ts": 0,
-  "dl": 0
+  "dl": 1
  },
  "debug": {
   "apply.careers.microsoft.com": {
@@ -36,7 +36,7 @@
     "data",
     "metadata"
    ],
-   "count": 23,
+   "count": 22,
    "locs": [
     [
      "Taiwan, Taoyuan County, Taoyuan",
@@ -89,19 +89,19 @@
     "data",
     "metadata"
    ],
-   "count": 143,
+   "count": 145,
    "locs": [
-    [
-     "Republic of China - Remote TWN, Taiwan",
-     "Republic of - Remote KOR, Korea, Republic of",
-     "Japan - Remote, Japan",
-     "Singapore - Remote, Singapore"
-    ],
     [
      "Republic of China - Remote TWN, Taiwan",
      "Santa Clara, California, United States of America",
      "Bangalore, India",
      "Cork, Ireland"
+    ],
+    [
+     "Republic of China - Remote TWN, Taiwan",
+     "Republic of - Remote KOR, Korea, Republic of",
+     "Japan - Remote, Japan",
+     "Singapore - Remote, Singapore"
     ],
     [
      "Kaohsiung, Kaohsiung (obsolete), Taiwan",
@@ -111,16 +111,17 @@
      "Hsinchu City, Taiwan"
     ],
     [
-     "Hsinchu City, Taiwan"
+     "Hsinchu City, Taiwan",
+     "Taipei, Taipei City, Taiwan"
     ]
    ]
   },
-  "dell_found": 85,
+  "dell_found": 84,
   "dell_by_id": 23
  },
  "desc_filled": {
   "amd": 27,
-  "ms": 15,
+  "ms": 14,
   "mi": 9,
   "qc": 49,
   "az": 24
