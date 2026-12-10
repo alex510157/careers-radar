@@ -21,7 +21,7 @@
  },
  "closed": {
   "amd": 0,
-  "ms": 0,
+  "ms": 6,
   "mi": 0,
   "qc": 0,
   "az": 0,
@@ -120,11 +120,10 @@
  },
  "desc_filled": {
   "amd": 27,
-  "ms": 17,
+  "ms": 15,
   "mi": 9,
   "qc": 49,
-  "az": 41,
-  "ts": 7
+  "az": 24
  },
  "dell_dropped_not_public": 0
 }
