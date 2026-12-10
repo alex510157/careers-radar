@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html data-theme="light" lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -664,8 +664,8 @@ function stats(){var root=$('view'),w=el('div');w.style.cssText='display:flex;fl
 /* cloud sync (per-user private doc; falls back to this browser only) */
 var CLOUD=null,SYNC='local',lastJson='',pushT=null,pushing=false;
 var RS=0;function curSet(){return {prof:PROF,fit:FITKW,ord:KEYS,pin:PIN,lm:LM,th:document.documentElement.getAttribute('data-theme')||'',lang:LANG}}
-function applySet(o){if(!o)return;try{if(o.prof){PROF=Object.assign({fp:0,packs:[],fx:[],flv:[],ffn:[],hide:{},nd:7},o.prof);localStorage.setItem('tech-jobs-prof',JSON.stringify(PROF))}if(o.fit&&o.fit.length)FITKW=o.fit.slice();if(o.ord&&o.ord.length){var n=o.ord.filter(function(k){return KEYS0.indexOf(k)>=0});KEYS0.forEach(function(k){if(n.indexOf(k)<0)n.push(k)});KEYS=n}if(o.pin)PIN={f:o.pin.f?1:0,a:o.pin.a?1:0};if(o.lm)LM=o.lm;if(o.th)document.documentElement.setAttribute('data-theme',o.th);if(o.lang)LANG=o.lang;
- localStorage.setItem('tech-jobs-fitkw',JSON.stringify(FITKW));localStorage.setItem('tech-jobs-order',JSON.stringify(KEYS));localStorage.setItem('tech-jobs-pin',JSON.stringify(PIN));localStorage.setItem('tech-jobs-logo',LM);if(o.th)localStorage.setItem('tech-jobs-theme',o.th);localStorage.setItem('tech-jobs-lang',LANG)}catch(e){}try{th()}catch(e){}}
+function applySet(o){if(!o)return;try{if(o.prof){PROF=Object.assign({fp:0,packs:[],fx:[],flv:[],ffn:[],hide:{},nd:7},o.prof);localStorage.setItem('tech-jobs-prof',JSON.stringify(PROF))}if(o.fit&&o.fit.length)FITKW=o.fit.slice();if(o.ord&&o.ord.length){var n=o.ord.filter(function(k){return KEYS0.indexOf(k)>=0});KEYS0.forEach(function(k){if(n.indexOf(k)<0)n.push(k)});KEYS=n}if(o.pin)PIN={f:o.pin.f?1:0,a:o.pin.a?1:0};if(o.lm)LM=o.lm;if(o.lang)LANG=o.lang;
+ localStorage.setItem('tech-jobs-fitkw',JSON.stringify(FITKW));localStorage.setItem('tech-jobs-order',JSON.stringify(KEYS));localStorage.setItem('tech-jobs-pin',JSON.stringify(PIN));localStorage.setItem('tech-jobs-logo',LM);localStorage.setItem('tech-jobs-lang',LANG)}catch(e){}try{th()}catch(e){}}
 function stateJson(){return JSON.stringify({fav:FAV,app:APP,trk:TRK,man:MAN,rs:RS,set:curSet()})}
 function restoreOnce(){if(RS)return;RS=1;pushCloud()}
 function syncLbl(){var e=$('sync');if(!e)return;var en=LANG==='en';e.textContent=SYNC==='cloud'?(en?'☁ Synced':'☁ 已同步'):SYNC==='wait'?(en?'☁ Connecting…':'☁ 連線中…'):(en?'This browser only':'僅存此瀏覽器');e.title=SYNC==='local'?(en?'Sign in to claude.ai to sync across devices':'登入 claude.ai 才能跨裝置同步'):''}
@@ -688,8 +688,8 @@ function mergeIn(c){var m={fav:Object.assign({},FAV,c.fav||{}),app:Object.assign
 /* theme */
 function dark(){var t=document.documentElement.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 function th(){$('theme').textContent=dark()?TX('☀ 淺色背景'):TX('☾ 深色背景')}
-try{var sv=localStorage.getItem('tech-jobs-theme');document.documentElement.setAttribute('data-theme',sv||'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}
-$('theme').onclick=function(){var n=dark()?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tech-jobs-theme',n)}catch(e){}th();pushCloud()};
+try{var sv=localStorage.getItem('tech-jobs-theme2');document.documentElement.setAttribute('data-theme',sv==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}
+$('theme').onclick=function(){var n=dark()?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tech-jobs-theme2',n)}catch(e){}th();pushCloud()};
 $('logoMode').onclick=function(){LM=LM==='img'?'mark':'img';try{localStorage.setItem('tech-jobs-logo',LM)}catch(e){}th();draw();pushCloud()};
 $('lang').onclick=function(){LANG=LANG==='en'?'zh':'en';try{localStorage.setItem('tech-jobs-lang',LANG)}catch(e){}th();draw();pushCloud()};
 th();S.key='d';draw();
