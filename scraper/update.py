@@ -378,6 +378,9 @@ def main():
                     old = prev[i]
                     if old[1 if k != 'ms' else 2] != row[1 if k != 'ms' else 2]:
                         H['chg'][f'{k}:{i}'] = TODAY
+                    # keep the fullest official description (older entries were sometimes shortened)
+                    if r.get('desc') and len(r['desc']) > len(D.get(f'{k}:{i}', '')) * 1.1:
+                        D[f'{k}:{i}'] = r['desc']; report.setdefault('desc_filled', {}).setdefault(k, 0); report['desc_filled'][k] += 1
                 else:
                     new_ids.append(i)
                     D[f'{k}:{i}'] = r['desc']
