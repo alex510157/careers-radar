@@ -21,7 +21,7 @@
  },
  "closed": {
   "amd": 0,
-  "ms": 6,
+  "ms": 0,
   "mi": 0,
   "qc": 0,
   "az": 0,
@@ -39,11 +39,11 @@
    "count": 23,
    "locs": [
     [
-     "Taiwan, Taoyuan County, Taoyuan"
-    ],
-    [
      "Taiwan, Taoyuan County, Taoyuan",
      "Singapore, Singapore, Singapore"
+    ],
+    [
+     "Taiwan, Taoyuan County, Taoyuan"
     ],
     [
      "Taiwan, Taoyuan County, Taoyuan"
@@ -117,6 +117,14 @@
   },
   "dell_found": 85,
   "dell_by_id": 23
+ },
+ "desc_filled": {
+  "amd": 27,
+  "ms": 17,
+  "mi": 9,
+  "qc": 49,
+  "az": 41,
+  "ts": 7
  },
  "dell_dropped_not_public": 0
 }
