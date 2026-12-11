@@ -1,11 +1,11 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "ok": {
-  "amd": 27,
+  "amd": 26,
   "ms": 16,
-  "mi": 9,
-  "qc": 50,
-  "az": 41,
+  "mi": 8,
+  "qc": 51,
+  "az": 39,
   "ts": 11,
   "dl": 106
  },
@@ -15,16 +15,16 @@
   "ms": 0,
   "mi": 0,
   "qc": 1,
-  "az": 0,
+  "az": 1,
   "ts": 0,
-  "dl": 0
+  "dl": 1
  },
  "closed": {
-  "amd": 0,
-  "ms": 7,
-  "mi": 0,
+  "amd": 1,
+  "ms": 0,
+  "mi": 1,
   "qc": 0,
-  "az": 0,
+  "az": 3,
   "ts": 0,
   "dl": 1
  },
@@ -39,8 +39,7 @@
    "count": 22,
    "locs": [
     [
-     "Taiwan, Taoyuan County, Taoyuan",
-     "Singapore, Singapore, Singapore"
+     "Taiwan, Taoyuan County, Taoyuan"
     ],
     [
      "Taiwan, Taoyuan County, Taoyuan"
@@ -63,7 +62,7 @@
     "data",
     "metadata"
    ],
-   "count": 113,
+   "count": 112,
    "locs": [
     [
      "Taipei City, Taipei City, Taiwan"
@@ -93,15 +92,15 @@
    "locs": [
     [
      "Republic of China - Remote TWN, Taiwan",
-     "Santa Clara, California, United States of America",
-     "Bangalore, India",
-     "Cork, Ireland"
-    ],
-    [
-     "Republic of China - Remote TWN, Taiwan",
      "Republic of - Remote KOR, Korea, Republic of",
      "Japan - Remote, Japan",
      "Singapore - Remote, Singapore"
+    ],
+    [
+     "Republic of China - Remote TWN, Taiwan",
+     "Santa Clara, California, United States of America",
+     "Bangalore, India",
+     "Cork, Ireland"
     ],
     [
      "Kaohsiung, Kaohsiung (obsolete), Taiwan",
@@ -111,20 +110,12 @@
      "Hsinchu City, Taiwan"
     ],
     [
-     "Hsinchu City, Taiwan",
-     "Taipei, Taipei City, Taiwan"
+     "Hsinchu City, Taiwan"
     ]
    ]
   },
-  "dell_found": 84,
-  "dell_by_id": 23
- },
- "desc_filled": {
-  "amd": 27,
-  "ms": 14,
-  "mi": 9,
-  "qc": 49,
-  "az": 24
+  "dell_found": 85,
+  "dell_by_id": 22
  },
  "dell_dropped_not_public": 0
 }

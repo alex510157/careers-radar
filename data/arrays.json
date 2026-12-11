@@ -181,15 +181,6 @@
 ""
 ],
 [
-"93209",
-"Senior Systems Design Engineer",
-"Taipei",
-" Engineering",
-"2026-10-08",
-"ADVANCE YOUR CAREER. ADVANCE THE WORLD. At AMD, we believe technology has the power to solve the world’s most important challenges.",
-""
-],
-[
 "92558",
 "Server BIOS Engineer",
 "Taipei",
@@ -1163,52 +1154,12 @@
 ],
 "MS": [
 [
-"1970393557050802",
-"200064709",
-"Principal Lab Architect",
-"Taiwan, New Taipei City, New Taipei City",
-"Technical Program Management",
-"2026-11-04"
-],
-[
 "1970393557070123",
 "200066481",
 "Senior Hardware Quality Engineer",
 "Taiwan, New Taipei City, New Taipei City",
 "Reliability Engineering",
 "2026-11-10"
-],
-[
-"1970393557042261",
-"200062494",
-"Principal System Technical Lead",
-"Taiwan, New Taipei City, New Taipei City",
-"Hardware Engineering",
-"2026-10-21"
-],
-[
-"1970393557074940",
-"200067710",
-"Senior Hardware System Engineer-Storage",
-"Taiwan, New Taipei City, New Taipei City",
-"Hardware Engineering",
-"2026-11-19"
-],
-[
-"1970393557078542",
-"200068511",
-"Manufacturing Engineer",
-"Taiwan, New Taipei City, New Taipei City",
-"Manufacturing Engineering",
-"2026-11-25"
-],
-[
-"1970393557074409",
-"200067544",
-"Senior Product Quality Engineer",
-"Taiwan, New Taipei City, New Taipei City",
-"Reliability Engineering",
-"2026-11-20"
 ],
 [
 "1970393557007542",
@@ -1219,12 +1170,20 @@
 "2026-09-30"
 ],
 [
-"1970393557055368",
-"200065938",
-"Senior Director of Hardware Technical Program Management",
+"1970393557074409",
+"200067544",
+"Senior Product Quality Engineer",
 "Taiwan, New Taipei City, New Taipei City",
-"Technical Program Management",
-"2026-11-10"
+"Reliability Engineering",
+"2026-11-20"
+],
+[
+"1970393557074940",
+"200067710",
+"Senior Hardware System Engineer-Storage",
+"Taiwan, New Taipei City, New Taipei City",
+"Hardware Engineering",
+"2026-11-19"
 ],
 [
 "1970393556991387",
@@ -1233,6 +1192,46 @@
 "Taiwan, New Taipei City, New Taipei City",
 "Hardware Engineering",
 "2026-09-14"
+],
+[
+"1970393557055368",
+"200065938",
+"Senior Director of Hardware Technical Program Management",
+"Taiwan, New Taipei City, New Taipei City",
+"Technical Program Management",
+"2026-11-10"
+],
+[
+"1970393557078542",
+"200068511",
+"Manufacturing Engineer",
+"Taiwan, New Taipei City, New Taipei City",
+"Manufacturing Engineering",
+"2026-11-25"
+],
+[
+"1970393557042261",
+"200062494",
+"Principal System Technical Lead",
+"Taiwan, New Taipei City, New Taipei City",
+"Hardware Engineering",
+"2026-10-21"
+],
+[
+"1970393557050802",
+"200064709",
+"Principal Lab Architect",
+"Taiwan, New Taipei City, New Taipei City",
+"Technical Program Management",
+"2026-11-04"
+],
+[
+"1970393557044884",
+"200063225",
+"Cloud Solution Architect Manager",
+"Taiwan, Taipei City, Taipei",
+"Cloud Solution Architecture",
+"2026-11-18"
 ],
 [
 "1970393556939520",
@@ -1251,6 +1250,22 @@
 "2026-09-21"
 ],
 [
+"1970393557055492",
+"200066047",
+"Strategic Account Executive",
+"Taiwan, Taipei City, Taipei",
+"Strategic Account Management",
+"2026-12-07"
+],
+[
+"1970393557074216",
+"200067519",
+"Account Technology Strategist - Public Sector",
+"Taiwan, Taipei City, Taipei",
+"Account Technology",
+"2026-11-18"
+],
+[
 "1970393557040106",
 "200061637",
 "Sr. Consultant",
@@ -1265,30 +1280,6 @@
 "Taiwan, Taipei City, Taipei",
 "Cloud Solution Architecture",
 "2026-11-30"
-],
-[
-"1970393557055492",
-"200066047",
-"Strategic Account Executive",
-"Taiwan, Taipei City, Taipei",
-"Strategic Account Management",
-"2026-12-07"
-],
-[
-"1970393557044884",
-"200063225",
-"Cloud Solution Architect Manager",
-"Taiwan, Taipei City, Taipei",
-"Cloud Solution Architecture",
-"2026-11-18"
-],
-[
-"1970393557074216",
-"200067519",
-"Account Technology Strategist - Public Sector",
-"Taiwan, Taipei City, Taipei",
-"Account Technology",
-"2026-11-18"
 ]
 ],
 "AP": [
@@ -1821,6 +1812,42 @@
 ],
 "MI": [
 [
+"45635351",
+"Principal, Post-Merger Integration",
+"Taipei City, Taipei City, Taiwan",
+"2026-11-23",
+"CSCD",
+"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
+"https://careers.micron.com/careers/job/45635351"
+],
+[
+"42799771",
+"APAC Technology Strategy & Ecosystem",
+"Taipei City, Taipei City, Taiwan",
+"2026-10-19",
+"Sales Organization",
+"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
+"https://careers.micron.com/careers/job/42799771"
+],
+[
+"44434375",
+"Staff, Global Account Sales",
+"Taipei City, Taipei City, Taiwan",
+"2026-09-12",
+"Sales Organization",
+"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
+"https://careers.micron.com/careers/job/44434375"
+],
+[
+"44515601",
+"SR. Sales Development Representative",
+"Taipei City, Taipei City, Taiwan",
+"2026-09-17",
+"Sales Organization",
+"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
+"https://careers.micron.com/careers/job/44515601"
+],
+[
 "44987151",
 "Staff Market Analyst",
 "Taipei City, Taipei City, Taiwan",
@@ -1839,33 +1866,6 @@
 "https://careers.micron.com/careers/job/42254591"
 ],
 [
-"44434375",
-"Staff, Global Account Sales",
-"Taipei City, Taipei City, Taiwan",
-"2026-09-12",
-"Sales Organization",
-"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
-"https://careers.micron.com/careers/job/44434375"
-],
-[
-"45635351",
-"Principal, Post-Merger Integration",
-"Taipei City, Taipei City, Taiwan",
-"2026-11-23",
-"CSCD",
-"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
-"https://careers.micron.com/careers/job/45635351"
-],
-[
-"44138954",
-"SR. Field Operations Analyst",
-"Taipei City, Taipei City, Taiwan",
-"2026-08-27",
-"Sales Organization",
-"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
-"https://careers.micron.com/careers/job/44138954"
-],
-[
 "44143838",
 "Sr. Principal(Director), Corporate Business Development",
 "Taipei City, Taipei City, Taiwan",
@@ -1882,24 +1882,6 @@
 "Sales Organization",
 "Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
 "https://careers.micron.com/careers/job/43515409"
-],
-[
-"42799771",
-"APAC Technology Strategy & Ecosystem",
-"Taipei City, Taipei City, Taiwan",
-"2026-10-19",
-"Sales Organization",
-"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
-"https://careers.micron.com/careers/job/42799771"
-],
-[
-"44515601",
-"SR. Sales Development Representative",
-"Taipei City, Taipei City, Taiwan",
-"2026-09-17",
-"Sales Organization",
-"Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.",
-"https://careers.micron.com/careers/job/44515601"
 ]
 ],
 "HP": [
@@ -3289,6 +3271,15 @@
 "https://www.amazon.jobs/en/jobs/10601687/sr-technical-program-manager-aws-generative-ai-ml-servers"
 ],
 [
+"10600440",
+"Sr. NPI Manufacturing Product Engineer, AI/ML Server Development",
+"Taipei City, TWN",
+"2026-12-10",
+"Hardware Development",
+"Amazon Web Services (AWS) Hardware Engineering designs and delivers next-generation cloud infrastructure.",
+"https://www.amazon.jobs/en/jobs/10600440/sr-npi-manufacturing-product-engineer-ai-ml-server-development"
+],
+[
 "10600434",
 "Senior Cloud Hardware Engineer, Accelerator Servers",
 "Taipei City, TWN",
@@ -3397,15 +3388,6 @@
 "https://www.amazon.jobs/en/jobs/10589021/sr-hardware-technical-program-manager-ring"
 ],
 [
-"10445399",
-"Sr Hardware Development Engineer, AWS Board Core Design Team",
-"Taipei City, TWN",
-"2026-06-10",
-"Hardware Development",
-"AWS EC2 owns the design, planning, delivery, and operation of all AWS server instances.",
-"https://www.amazon.jobs/en/jobs/10445399/sr-hardware-development-engineer-aws-board-core-design-team"
-],
-[
 "10583623",
 "EHS Specialist",
 "Taipei City, TWN",
@@ -3422,15 +3404,6 @@
 "Operations, IT, & Support Engineering",
 "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure.",
 "https://www.amazon.jobs/en/jobs/10582087/data-center-operation-technician-it-engineer-tpe-dco"
-],
-[
-"10581200",
-"Trade Compliance PM, APAC, GTPC",
-"Taipei City, TWN",
-"2026-10-16",
-"Project/Program/Product Management--Non-Tech",
-"Amazon Web Services (AWS) Security is looking for an experienced APAC Trade Compliance Program Manager (PM) to support our business on a broad range of import and export compliance matters.",
-"https://www.amazon.jobs/en/jobs/10581200/trade-compliance-pm-apac-gtpc"
 ],
 [
 "10448472",
@@ -3494,15 +3467,6 @@
 "Operations, IT, & Support Engineering",
 "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure.",
 "https://www.amazon.jobs/en/jobs/10525241/data-center-operation-manager"
-],
-[
-"10509886",
-"Senior Cloud Connectivity Engineer, Network Product Development ",
-"Taipei City, TWN",
-"2026-08-21",
-"Hardware Development",
-"AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure.",
-"https://www.amazon.jobs/en/jobs/10509886/senior-cloud-connectivity-engineer-network-product-development"
 ],
 [
 "10457794",
@@ -3736,15 +3700,6 @@
 ],
 "QC": [
 [
-"3092922",
-"Server Structural FEA Engineer",
-"Republic of China - Remote TWN, Taiwan; Santa Clara, California, United States of America; Bangalore, India; Cork, Ireland",
-"2026-10-29",
-"Systems Engineering",
-"Engineering Group, Engineering Group > Systems Engineering",
-"https://careers.qualcomm.com/careers/job/446719156242"
-],
-[
 "3093804",
 "Staff, Technical Standards – RISC-V SOC (Korea/Taiwan/Singapore/Japan Remote)",
 "Republic of China - Remote TWN, Taiwan; Republic of - Remote KOR, Korea, Republic of; Japan - Remote, Japan; Singapore - Remote, Singapore",
@@ -3754,49 +3709,13 @@
 "https://careers.qualcomm.com/careers/job/446719734674"
 ],
 [
-"3096736",
-"Senior Director, Project Engineering - Taiwan",
-"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
-"2026-09-23",
-"ASICS Engineering",
-"Engineering Group, Engineering Group > ASICS Engineering",
-"https://careers.qualcomm.com/careers/job/446721130481"
-],
-[
-"3095399",
-"FPGA Emulation Engineer, up to Staff",
-"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
-"2026-08-21",
-"ASICS Engineering",
-"Engineering Group, Engineering Group > ASICS Engineering",
-"https://careers.qualcomm.com/careers/job/446720496891"
-],
-[
-"3095627",
-"ASIC Design Engineering - Multiple function",
-"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
-"2026-08-24",
-"ASICS Engineering",
-"Engineering Group, Engineering Group > ASICS Engineering",
-"https://careers.qualcomm.com/careers/job/446720682533"
-],
-[
-"3096741",
-"Video BSP Engineer, Staff",
-"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
-"2026-09-17",
-"Software Engineering",
-"Engineering Group, Engineering Group > Hardware Applications Engineering",
-"https://careers.qualcomm.com/careers/job/446721130806"
-],
-[
-"3096826",
-"Product Test Engineer, up to Staff",
-"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
-"2026-09-18",
-"Hardware Engineering",
-"Engineering Group, Engineering Group > Hardware Engineering",
-"https://careers.qualcomm.com/careers/job/446721144351"
+"3092922",
+"Server Structural FEA Engineer",
+"Republic of China - Remote TWN, Taiwan; Santa Clara, California, United States of America; Bangalore, India; Cork, Ireland",
+"2026-10-29",
+"Systems Engineering",
+"Engineering Group, Engineering Group > Systems Engineering",
+"https://careers.qualcomm.com/careers/job/446719156242"
 ],
 [
 "3097327",
@@ -3808,40 +3727,13 @@
 "https://careers.qualcomm.com/careers/job/446721334587"
 ],
 [
-"3085361",
-"Product Test Engineer, Staff",
+"3085252",
+"SoC Front-End Integrator, Senior to Staff (Hsinchu, Taipei)",
 "Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
-"2026-12-09",
-"Hardware Engineering",
-"Engineering Group, Engineering Group > Hardware Engineering",
-"https://careers.qualcomm.com/careers/job/446716616234"
-],
-[
-"3092320",
-"Software Director, Engineering",
-"Taipei, Taipei City, Taiwan; Hsinchu City, Taiwan",
-"2026-06-03",
-"Systems Engineering",
-"Engineering Group, Engineering Group > Systems Engineering",
-"https://careers.qualcomm.com/careers/job/446718808170"
-],
-[
-"3096076",
-"Software Engineer, LiteRT / On-Device AI",
-"Taipei, Taipei City, Taiwan; Hsinchu City, Taiwan",
-"2026-09-14",
-"Machine Learning Engineering",
-"Engineering Group, Engineering Group > Machine Learning Engineering",
-"https://careers.qualcomm.com/careers/job/446721079556"
-],
-[
-"3098559",
-"Platform Engineer – IoT Camera Systems /  Embedded Linux , up to Staff",
-"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
-"2026-10-26",
-"Software Applications Engineering",
-"Engineering Group, Engineering Group > Software Applications Engineering",
-"https://careers.qualcomm.com/careers/job/446721734571"
+"2026-01-30",
+"ASICS Engineering",
+"Engineering Group, Engineering Group > ASICS Engineering",
+"https://careers.qualcomm.com/careers/job/446716388404"
 ],
 [
 "3093408",
@@ -3851,6 +3743,15 @@
 "ASICS Engineering",
 "Engineering Group, Engineering Group > ASICS Engineering",
 "https://careers.qualcomm.com/careers/job/446719445387"
+],
+[
+"3085361",
+"Product Test Engineer, Staff",
+"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
+"2026-12-09",
+"Hardware Engineering",
+"Engineering Group, Engineering Group > Hardware Engineering",
+"https://careers.qualcomm.com/careers/job/446716616234"
 ],
 [
 "3093416",
@@ -3871,6 +3772,24 @@
 "https://careers.qualcomm.com/careers/job/446719594616"
 ],
 [
+"3095627",
+"ASIC Design Engineering - Multiple function",
+"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
+"2026-08-24",
+"ASICS Engineering",
+"Engineering Group, Engineering Group > ASICS Engineering",
+"https://careers.qualcomm.com/careers/job/446720682533"
+],
+[
+"3095399",
+"FPGA Emulation Engineer, up to Staff",
+"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
+"2026-08-21",
+"ASICS Engineering",
+"Engineering Group, Engineering Group > ASICS Engineering",
+"https://careers.qualcomm.com/careers/job/446720496891"
+],
+[
 "3085251",
 "High‑Speed IP Integration Engineer, Up to Snr Staff (USB/PCIe/UHS) (Hsinchu, Taipei)",
 "Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
@@ -3880,13 +3799,22 @@
 "https://careers.qualcomm.com/careers/job/446716388159"
 ],
 [
-"3085252",
-"SoC Front-End Integrator, Senior to Staff (Hsinchu, Taipei)",
+"3098559",
+"Platform Engineer – IoT Camera Systems /  Embedded Linux , up to Staff",
 "Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
-"2026-01-30",
-"ASICS Engineering",
-"Engineering Group, Engineering Group > ASICS Engineering",
-"https://careers.qualcomm.com/careers/job/446716388404"
+"2026-10-26",
+"Software Applications Engineering",
+"Engineering Group, Engineering Group > Software Applications Engineering",
+"https://careers.qualcomm.com/careers/job/446721734571"
+],
+[
+"3092320",
+"Software Director, Engineering (Up to Director)",
+"Taipei, Taipei City, Taiwan; Hsinchu City, Taiwan",
+"2026-12-10",
+"Systems Engineering",
+"Engineering Group, Engineering Group > Systems Engineering",
+"https://careers.qualcomm.com/careers/job/446718808170"
 ],
 [
 "3097328",
@@ -3898,94 +3826,49 @@
 "https://careers.qualcomm.com/careers/job/446721334863"
 ],
 [
-"3100427",
-"SW Display Engineer, Up to Staff",
-"Taipei, Taipei City, Taiwan",
-"2026-12-07",
+"3096076",
+"Software Engineer, LiteRT / On-Device AI",
+"Taipei, Taipei City, Taiwan; Hsinchu City, Taiwan",
+"2026-09-14",
+"Machine Learning Engineering",
+"Engineering Group, Engineering Group > Machine Learning Engineering",
+"https://careers.qualcomm.com/careers/job/446721079556"
+],
+[
+"3096826",
+"Product Test Engineer, up to Staff",
+"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
+"2026-09-18",
+"Hardware Engineering",
+"Engineering Group, Engineering Group > Hardware Engineering",
+"https://careers.qualcomm.com/careers/job/446721144351"
+],
+[
+"3096736",
+"Senior Director, Project Engineering - Taiwan",
+"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
+"2026-09-23",
+"ASICS Engineering",
+"Engineering Group, Engineering Group > ASICS Engineering",
+"https://careers.qualcomm.com/careers/job/446721130481"
+],
+[
+"3096741",
+"Video BSP Engineer, Staff",
+"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
+"2026-09-17",
 "Software Engineering",
-"Engineering Group, Engineering Group > Software Engineering",
-"https://careers.qualcomm.com/careers/job/446722529600"
+"Engineering Group, Engineering Group > Hardware Applications Engineering",
+"https://careers.qualcomm.com/careers/job/446721130806"
 ],
 [
-"3087605",
-"Camera ISP/IQ tuning Engineer, Senior to Staff",
-"Taipei, Taipei City, Taiwan",
-"2026-03-09",
-"Software Applications Engineering",
-"Engineering Group, Engineering Group > Software Applications Engineering",
-"https://careers.qualcomm.com/careers/job/446717343456"
-],
-[
-"3096382",
-"Camera ISP System Engineer, up to Staff (IoT)",
-"Taipei, Taipei City, Taiwan",
-"2026-12-08",
-"Systems Engineering",
-"Engineering Group, Engineering Group > Systems Engineering",
-"https://careers.qualcomm.com/careers/job/446721218104"
-],
-[
-"3100431",
-"Account Manager, PC & Automotive (RSM/Sr AM)",
-"Taipei, Taipei City, Taiwan",
-"2026-12-09",
-"Sales - ACIP",
-"Sales, Business Development & Marketing Group, Sales, Business Development & Marketing Group > Sales - ACIP",
-"https://careers.qualcomm.com/careers/job/446722557343"
-],
-[
-"3099203",
-"AI Software Applications Engineer",
-"Taipei, Taipei City, Taiwan",
-"2026-12-09",
-"Software Applications Engineering",
-"Engineering Group, Engineering Group > Software Applications Engineering",
-"https://careers.qualcomm.com/careers/job/446722062302"
-],
-[
-"3098091",
-"Acoustic Audio Tuning Engineer, up to Staff",
-"Taipei, Taipei City, Taiwan",
-"2026-10-19",
-"Software Applications Engineering",
-"Engineering Group, Engineering Group > Software Applications Engineering",
-"https://careers.qualcomm.com/careers/job/446721556248"
-],
-[
-"3082925",
-"PMIC SW Engineer",
-"Taipei, Taipei City, Taiwan",
-"2025-12-02",
-"Software Applications Engineering",
-"Engineering Group, Engineering Group > Software Applications Engineering",
-"https://careers.qualcomm.com/careers/job/446715699393"
-],
-[
-"3081550",
-"Data Compression Research Engineer",
-"Taipei, Taipei City, Taiwan",
-"2025-11-05",
-"Video Standards Engineering",
-"Engineering Group, Engineering Group > Video Standards Engineering",
-"https://careers.qualcomm.com/careers/job/446715343548"
-],
-[
-"3083423",
-"Data Center AI Platform Firmware Engineer, Senior to Staff",
-"Taipei, Taipei City, Taiwan",
-"2026-11-25",
-"Hardware Engineering; Software Engineering",
-"Engineering Group, Engineering Group > Software Engineering",
-"https://careers.qualcomm.com/careers/job/446715840529"
-],
-[
-"3082569",
-"Product Manager, Staff",
-"Taipei, Taipei City, Taiwan",
-"2026-10-21",
-"Product Management",
-"Operations Group, Operations Group > Product Management",
-"https://careers.qualcomm.com/careers/job/446717057171"
+"3100320",
+"Talent Acquisition Manager, APAC",
+"Hsinchu City, Taiwan; Taipei, Taipei City, Taiwan",
+"2026-12-11",
+"Talent Acquisition",
+"Human Resources Group, Human Resources Group > Talent Acquisition",
+"https://careers.qualcomm.com/careers/job/446722631306"
 ],
 [
 "3098558",
@@ -3997,58 +3880,13 @@
 "https://careers.qualcomm.com/careers/job/446721734547"
 ],
 [
-"3099125",
-"ISP Design Engineer, up to Staff",
-"Taipei, Taipei City, Taiwan",
-"2026-11-23",
-"ASICS Engineering",
-"Engineering Group, Engineering Group > ASICS Engineering",
-"https://careers.qualcomm.com/careers/job/446721997561"
-],
-[
-"3099202",
-"PCIe Software Applications Engineer - Neihu",
+"3100431",
+"Account Manager, PC & Automotive (RSM/Sr AM)",
 "Taipei, Taipei City, Taiwan",
 "2026-12-09",
-"Software Applications Engineering",
-"Engineering Group, Engineering Group > Software Applications Engineering",
-"https://careers.qualcomm.com/careers/job/446722070494"
-],
-[
-"3089707",
-"Sr. Product Marketing Manager, Automotive",
-"Taipei, Taipei City, Taiwan",
-"2026-09-18",
-"Marketing",
-"Sales, Business Development & Marketing Group, Sales, Business Development & Marketing Group > Marketing",
-"https://careers.qualcomm.com/careers/job/446718041729"
-],
-[
-"3090109",
-"Camera ISP Algorithm Engineer (Taipei)",
-"Taipei, Taipei City, Taiwan",
-"2026-04-21",
-"Systems Engineering",
-"Engineering Group, Engineering Group > Systems Engineering",
-"https://careers.qualcomm.com/careers/job/446718155711"
-],
-[
-"3091655",
-"HW Baseband Customer Support Engineer – Compute, up to Staff",
-"Taipei, Taipei City, Taiwan",
-"2026-05-20",
-"Hardware Applications Engineering",
-"Engineering Group, Engineering Group > Hardware Applications Engineering",
-"https://careers.qualcomm.com/careers/job/446718591432"
-],
-[
-"3093260",
-"Camera 3A System Engineer, up to Sr. (IOT)",
-"Taipei, Taipei City, Taiwan",
-"2026-06-28",
-"Camera Engineering",
-"Engineering Group, Engineering Group > Systems Engineering",
-"https://careers.qualcomm.com/careers/job/446719393456"
+"Sales - ACIP",
+"Sales, Business Development & Marketing Group, Sales, Business Development & Marketing Group > Sales - ACIP",
+"https://careers.qualcomm.com/careers/job/446722557343"
 ],
 [
 "3093761",
@@ -4060,13 +3898,67 @@
 "https://careers.qualcomm.com/careers/job/446719655720"
 ],
 [
-"3092730",
-"Video Codec Design Engineer, up to Staff",
+"3093819",
+"Senior Software Product Application Engineer - Video SoC",
 "Taipei, Taipei City, Taiwan",
-"2026-07-31",
-"ASICS Engineering",
-"Engineering Group, Engineering Group > ASICS Engineering",
-"https://careers.qualcomm.com/careers/job/446719060554"
+"2026-07-10",
+"Software Applications Engineering",
+"Engineering Group, Engineering Group > Software Applications Engineering",
+"https://careers.qualcomm.com/careers/job/446719661985"
+],
+[
+"3093980",
+"Senior Product Software Application Engineer – IP Camera / IoT",
+"Taipei, Taipei City, Taiwan",
+"2026-09-07",
+"Software Applications Engineering",
+"Engineering Group, Engineering Group > Software Applications Engineering",
+"https://careers.qualcomm.com/careers/job/446719749703"
+],
+[
+"3087605",
+"Camera ISP/IQ tuning Engineer, Senior to Staff",
+"Taipei, Taipei City, Taiwan",
+"2026-03-09",
+"Software Applications Engineering",
+"Engineering Group, Engineering Group > Software Applications Engineering",
+"https://careers.qualcomm.com/careers/job/446717343456"
+],
+[
+"3081550",
+"Data Compression Research Engineer",
+"Taipei, Taipei City, Taiwan",
+"2025-11-05",
+"Video Standards Engineering",
+"Engineering Group, Engineering Group > Video Standards Engineering",
+"https://careers.qualcomm.com/careers/job/446715343548"
+],
+[
+"3082925",
+"PMIC SW Engineer",
+"Taipei, Taipei City, Taiwan",
+"2025-12-02",
+"Software Applications Engineering",
+"Engineering Group, Engineering Group > Software Applications Engineering",
+"https://careers.qualcomm.com/careers/job/446715699393"
+],
+[
+"3082569",
+"Product Manager, Staff",
+"Taipei, Taipei City, Taiwan",
+"2026-10-21",
+"Product Management",
+"Operations Group, Operations Group > Product Management",
+"https://careers.qualcomm.com/careers/job/446717057171"
+],
+[
+"3083423",
+"Data Center AI Platform Firmware Engineer, Senior to Staff",
+"Taipei, Taipei City, Taiwan",
+"2026-11-25",
+"Hardware Engineering; Software Engineering",
+"Engineering Group, Engineering Group > Software Engineering",
+"https://careers.qualcomm.com/careers/job/446715840529"
 ],
 [
 "3084945",
@@ -4076,15 +3968,6 @@
 "Hardware Engineering",
 "Engineering Group, Engineering Group > Hardware Engineering",
 "https://careers.qualcomm.com/careers/job/446716311003"
-],
-[
-"3085369",
-"Hardware Application engineer, Senior",
-"Taipei, Taipei City, Taiwan",
-"2026-07-07",
-"Hardware Applications Engineering",
-"Engineering Group, Engineering Group > Hardware Applications Engineering",
-"https://careers.qualcomm.com/careers/job/446716616814"
 ],
 [
 "3084944",
@@ -4114,49 +3997,67 @@
 "https://careers.qualcomm.com/careers/job/446716566628"
 ],
 [
-"3099638",
-"Product Marketing Manager, Staff (Data Center)",
+"3085369",
+"Hardware Application engineer, Senior",
 "Taipei, Taipei City, Taiwan",
-"2026-11-25",
+"2026-07-07",
+"Hardware Applications Engineering",
+"Engineering Group, Engineering Group > Hardware Applications Engineering",
+"https://careers.qualcomm.com/careers/job/446716616814"
+],
+[
+"3089707",
+"Sr. Product Marketing Manager, Automotive",
+"Taipei, Taipei City, Taiwan",
+"2026-09-18",
 "Marketing",
 "Sales, Business Development & Marketing Group, Sales, Business Development & Marketing Group > Marketing",
-"https://careers.qualcomm.com/careers/job/446722336761"
+"https://careers.qualcomm.com/careers/job/446718041729"
 ],
 [
-"3099639",
-"Regional Sales Manager (RSM), Sales - Networking",
+"3090109",
+"Camera ISP Algorithm Engineer (Taipei)",
 "Taipei, Taipei City, Taiwan",
-"2026-11-25",
-"Sales - ACIP",
-"Sales, Business Development & Marketing Group, Sales, Business Development & Marketing Group > Sales - ACIP",
-"https://careers.qualcomm.com/careers/job/446722344560"
+"2026-04-21",
+"Systems Engineering",
+"Engineering Group, Engineering Group > Systems Engineering",
+"https://careers.qualcomm.com/careers/job/446718155711"
 ],
 [
-"3098623",
-"Power Design Engineer, up to Staff",
+"3100427",
+"SW Display Engineer, Up to Staff",
 "Taipei, Taipei City, Taiwan",
-"2026-10-27",
-"Hardware Engineering",
-"Engineering Group, Engineering Group > Hardware Engineering",
-"https://careers.qualcomm.com/careers/job/446721766484"
+"2026-12-07",
+"Software Engineering",
+"Engineering Group, Engineering Group > Software Engineering",
+"https://careers.qualcomm.com/careers/job/446722529600"
 ],
 [
-"3093819",
-"Senior Software Product Application Engineer - Video SoC",
+"3092730",
+"Video Codec Design Engineer, up to Staff",
 "Taipei, Taipei City, Taiwan",
-"2026-07-10",
-"Software Applications Engineering",
-"Engineering Group, Engineering Group > Software Applications Engineering",
-"https://careers.qualcomm.com/careers/job/446719661985"
+"2026-07-31",
+"ASICS Engineering",
+"Engineering Group, Engineering Group > ASICS Engineering",
+"https://careers.qualcomm.com/careers/job/446719060554"
 ],
 [
-"3093980",
-"Senior Product Software Application Engineer – IP Camera / IoT",
+"3091655",
+"HW Baseband Customer Support Engineer – Compute, up to Staff",
 "Taipei, Taipei City, Taiwan",
-"2026-09-07",
-"Software Applications Engineering",
-"Engineering Group, Engineering Group > Software Applications Engineering",
-"https://careers.qualcomm.com/careers/job/446719749703"
+"2026-05-20",
+"Hardware Applications Engineering",
+"Engineering Group, Engineering Group > Hardware Applications Engineering",
+"https://careers.qualcomm.com/careers/job/446718591432"
+],
+[
+"3093260",
+"Camera 3A System Engineer, up to Sr. (IOT)",
+"Taipei, Taipei City, Taiwan",
+"2026-06-28",
+"Camera Engineering",
+"Engineering Group, Engineering Group > Systems Engineering",
+"https://careers.qualcomm.com/careers/job/446719393456"
 ],
 [
 "3094262",
@@ -4177,6 +4078,42 @@
 "https://careers.qualcomm.com/careers/job/446720156848"
 ],
 [
+"3098623",
+"Power Design Engineer, up to Staff",
+"Taipei, Taipei City, Taiwan",
+"2026-10-27",
+"Hardware Engineering",
+"Engineering Group, Engineering Group > Hardware Engineering",
+"https://careers.qualcomm.com/careers/job/446721766484"
+],
+[
+"3098091",
+"Acoustic Audio Tuning Engineer, up to Staff",
+"Taipei, Taipei City, Taiwan",
+"2026-10-19",
+"Software Applications Engineering",
+"Engineering Group, Engineering Group > Software Applications Engineering",
+"https://careers.qualcomm.com/careers/job/446721556248"
+],
+[
+"3099638",
+"Product Marketing Manager, Staff (Data Center)",
+"Taipei, Taipei City, Taiwan",
+"2026-11-25",
+"Marketing",
+"Sales, Business Development & Marketing Group, Sales, Business Development & Marketing Group > Marketing",
+"https://careers.qualcomm.com/careers/job/446722336761"
+],
+[
+"3099639",
+"Regional Sales Manager (RSM), Sales - Networking",
+"Taipei, Taipei City, Taiwan",
+"2026-11-25",
+"Sales - ACIP",
+"Sales, Business Development & Marketing Group, Sales, Business Development & Marketing Group > Sales - ACIP",
+"https://careers.qualcomm.com/careers/job/446722344560"
+],
+[
 "3084948",
 "(Data Center) ODM UEFI/BIOS Engineer, Senior",
 "Taipei, Taipei City, Taiwan",
@@ -4184,6 +4121,42 @@
 "Software Engineering",
 "Engineering Group, Engineering Group > Software Engineering",
 "https://careers.qualcomm.com/careers/job/446716338830"
+],
+[
+"3099125",
+"ISP Design Engineer, up to Staff",
+"Taipei, Taipei City, Taiwan",
+"2026-11-23",
+"ASICS Engineering",
+"Engineering Group, Engineering Group > ASICS Engineering",
+"https://careers.qualcomm.com/careers/job/446721997561"
+],
+[
+"3099203",
+"AI Software Applications Engineer",
+"Taipei, Taipei City, Taiwan",
+"2026-12-09",
+"Software Applications Engineering",
+"Engineering Group, Engineering Group > Software Applications Engineering",
+"https://careers.qualcomm.com/careers/job/446722062302"
+],
+[
+"3099202",
+"PCIe Software Applications Engineer - Neihu",
+"Taipei, Taipei City, Taiwan",
+"2026-12-09",
+"Software Applications Engineering",
+"Engineering Group, Engineering Group > Software Applications Engineering",
+"https://careers.qualcomm.com/careers/job/446722070494"
+],
+[
+"3096382",
+"Camera ISP System Engineer, up to Staff (IoT)",
+"Taipei, Taipei City, Taiwan",
+"2026-12-08",
+"Systems Engineering",
+"Engineering Group, Engineering Group > Systems Engineering",
+"https://careers.qualcomm.com/careers/job/446721218104"
 ]
 ],
 "BC": [
@@ -4225,5 +4198,5 @@
 "JR0289773": "https://intel.wd1.myworkdayjobs.com/External/job/Taiwan-Taipei/Physical-AI-HW-component-Engineer_JR0289773-1",
 "JR0289768": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Taiwan-Taipei/Physical-AI---Robotics-Hardware-Design-Engineer_JR0289768"
 },
-"ASOF": "2026-12-10"
+"ASOF": "2026-12-11"
 }
