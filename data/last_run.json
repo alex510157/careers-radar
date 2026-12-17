@@ -1,32 +1,32 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-17",
  "ok": {
   "amd": 26,
-  "ms": 16,
-  "mi": 8,
-  "qc": 51,
-  "az": 39,
-  "ts": 11,
-  "dl": 106
+  "ms": 17,
+  "mi": 7,
+  "qc": 49,
+  "az": 38,
+  "ts": 12,
+  "dl": 108
  },
  "failed": {},
  "new": {
   "amd": 0,
   "ms": 0,
   "mi": 0,
-  "qc": 1,
-  "az": 1,
+  "qc": 0,
+  "az": 0,
   "ts": 0,
   "dl": 1
  },
  "closed": {
-  "amd": 1,
-  "ms": 0,
-  "mi": 1,
+  "amd": 0,
+  "ms": 6,
+  "mi": 0,
   "qc": 0,
-  "az": 3,
+  "az": 0,
   "ts": 0,
-  "dl": 1
+  "dl": 4
  },
  "debug": {
   "apply.careers.microsoft.com": {
@@ -36,7 +36,7 @@
     "data",
     "metadata"
    ],
-   "count": 22,
+   "count": 23,
    "locs": [
     [
      "Taiwan, Taoyuan County, Taoyuan"
@@ -48,7 +48,8 @@
      "Taiwan, Taoyuan County, Taoyuan"
     ],
     [
-     "Taiwan, Taoyuan County, Taoyuan"
+     "Taiwan, Taoyuan County, Taoyuan",
+     "Singapore, Singapore, Singapore"
     ],
     [
      "Taiwan, Taoyuan County, Taoyuan"
@@ -62,7 +63,7 @@
     "data",
     "metadata"
    ],
-   "count": 112,
+   "count": 114,
    "locs": [
     [
      "Taipei City, Taipei City, Taiwan"
@@ -88,7 +89,7 @@
     "data",
     "metadata"
    ],
-   "count": 145,
+   "count": 142,
    "locs": [
     [
      "Republic of China - Remote TWN, Taiwan",
@@ -103,19 +104,29 @@
      "Cork, Ireland"
     ],
     [
-     "Kaohsiung, Kaohsiung (obsolete), Taiwan",
-     "Taichung, Taichung City, Taiwan"
+     "San Diego, California, United States of America",
+     "Hsinchu City, Taiwan",
+     "Munich, Germany",
+     "Stockholm, Sweden"
     ],
     [
-     "Hsinchu City, Taiwan"
+     "Hsinchu City, Taiwan",
+     "Taipei, Taipei City, Taiwan"
     ],
     [
      "Hsinchu City, Taiwan"
     ]
    ]
   },
-  "dell_found": 85,
+  "dell_found": 86,
   "dell_by_id": 22
+ },
+ "desc_filled": {
+  "amd": 26,
+  "ms": 14,
+  "mi": 7,
+  "qc": 49,
+  "az": 22
  },
  "dell_dropped_not_public": 0
 }
